@@ -1,0 +1,61 @@
+AGENT STUDIO DISCOVERY CALL - PRIVATE BANKING TRANSFORMATION - CLEANED TRANSCRIPT
+Recording start: 11:00
+ 
+Speakers
+  DARREN  = Product Owner, Agent Studio (CDAO)
+  ANDRÉS  = CDAO (joined to listen)
+  PB      = Interviewee, Global Private Banking Transformation team [name not captured]
+ 
+Cleanup notes
+  - The two audio channels (Remote and Microphone) are merged into one transcript. Filler words, false starts and repeated words are removed. The meaning is unchanged.
+  - The call recording stops partway through PB's mortgage example. Section 2 is Andrés and Darren's debrief after the call. Only Andrés's side of the debrief was recorded, so Darren's replies are missing there.
+  - Speech-to-text errors are fixed: "powered in this by" -> forwarded this by; "free stacks" -> freeze; "Q1 through Q million planning" -> Q1-Q4 planning.
+  - [brackets] mark editorial notes or words that were inaudible.
+ 
+============================================================
+SECTION 1 - DISCOVERY CALL
+============================================================
+ 
+PB: Hi, how are you?
+ 
+ANDRÉS: I'm good, how are you? Nice to meet you. Let me check whether Darren is joining this one.
+ 
+DARREN: Hey, what's up? I'm great, how are you doing? Sorry I'm a minute late. I was deep in an Agent Studio conversation with one of the developers. I sent out so many of these invites, so please don't be offended if I don't remember. Did I send it to you directly, or was it forwarded to you?
+ 
+PB: I think Verrinda [sp?] forwarded it to me.
+ 
+DARREN: Ah, she's on it too. Cool. Let me get my things together. Did you have a good weekend? Do anything crazy?
+ 
+PB: Not really. The only crazy thing these days is releasing before the freeze.
+ 
+DARREN: Oh my God, I meant real-world stuff, not this. I found a new book series I can't put down: the Dungeon Crawler books. Look them up. They first came out in 2020 and there are eight of them now.
+ 
+[Brief aside about Dune]
+ 
+DARREN: One second. I think Anthony was also supposed to join. If not, it can just be the two of us. I don't want to waste anyone's time. Okay. First off, have you met Bitten at all?
+ 
+[No clear answer captured]
+ 
+DARREN: Just wondering. And do you know why you're here? I want to start there.
+ 
+PB: I saw the invite, but a quick summary would help.
+ 
+DARREN: Sure. I'm Darren, the new product owner for Agent Studio. I've been in the role about two and a half months, so I'm still getting up to speed. We're also doing Q1-Q4 planning for next year. For a bit more context, we have a new MD and we've reorganized. So now we're asking what Agent Studio needs to become, from today into 2050 or whatever it's going to be, to best fit our users' needs.
+ 
+So we're starting from the ground up. Tell us about your business line, what you're doing and how agents fit in. Then we can talk about your needs going forward. Does that make sense? Any questions or concerns before we start? Andrés is either along for the ride or will ask some questions. We're all just trying to hear directly from users. So why don't we start with your experience with agents and what your team is doing?
+ 
+PB: One quick question, Darren. When you say Agent Studio, you mean the CDAO Agent Studio offering, right?
+ 
+DARREN: Yes. Or you can just talk about agents in general, even if you're not using Agent Studio. I want to hear what you're doing and what you're not doing.
+ 
+PB: Got it. We're part of the Global Private Banking Transformation team. Right now we're trying to reimagine the existing business as you would design it if you'd had agentic AI from the start.
+ 
+Most of the organization focuses on business process automation. We're trying to do business process transformation. Here's the difference. Take a mortgage application, from the first request through financing and the final payout. The firm performs a certain number of steps. Over time, people here arranged those steps into a mix of sequential and parallel stages, with deterministic checks, human checks and approvals. We tend to assume that's the best way to run the process. But AI lets you rethink it. You can run some steps in parallel and let agents make some decisions on their own. You can also find inefficiencies we've built into the process and drop steps that are no longer needed.
+ 
+The first step is usually to look at the checks and actions that people perform and ask whether agents can handle them autonomously or automatically.
+ 
+We start by mapping the functional structure of the business. Within private banking, for example, there's lending, trust and estate, and client onboarding. Within each, we look at the functions performed. Then, instead of drawing or coding a workflow, we ask whether the job can be done by agents handing work to each other and loading skills at runtime, depending on the task that comes in.
+ 
+Let me walk you through a simple use case. A private banking client calls their banker and says, "I want to buy an $800,000 property in Texas. What do I need to do?" That's the whole question. The banker knows who the client is. Today, the banker has to pull up the client's information, sometimes go away and do some analysis, then come back. There's back and forth between banker and client. The banker may ask for more documents, and the client may take a few days to send them. With all that—
+ 
+[Recording of the call ends here]
