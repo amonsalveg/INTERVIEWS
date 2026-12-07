@@ -1,254 +1,205 @@
-Transcript 14:31
-Remote: . Nice, that's fun. So nice when you find a new new thing, right? Yeah, I hear you man. Um, so um, yeah, so do you know why you're
-Microphone: . I saw that's fun. It's nice when you find a new new thing, right? Yeah, I hear you, man. Um, so um, yeah, so do you know why you're
-Remote: I Oh, hang on, we lost you for a sec.
-Microphone: Oh, hang on, we lost you for a sec. I think we lost him. I will. I.
-Remote: Hello, how you doing?
-Microphone: Hello, how are you doing? Good, good.
-Remote: Um
-Microphone: Um
-Microphone: Yeah, he's been having a few like issues with his personal laptop on in Jersey City.
-Remote: Oh, right.
-Microphone: Oh, right. Yeah.
-Remote: I think he was about to tell me why I'm here.
-Microphone: I think he was about to tell me why I'm here. Yeah. That was kind of funny. Uh, he's back. I'm back. I'm back. It's been really weird today. I don't know. I got to report this. I was just telling him that. Yeah. So, um, do you know why
-Remote: Oh there we go. I'm back, I'm back. It's been really weird today. I don't know. I got to report this. Um, Yeah. So, um, do you know why you're here at all today? um, besides the invite? Uh, that was just a question first off. I I missed the
-Microphone: hear at all today um besides the invite? Uh that was just a question first off. I I missed the minute I died. Um I I understand that
-Remote: I don't. Um I I understand that
-Remote: Okay, so, um
-Microphone: Okay, so, um
-Microphone: No, I did. Why don't you just. Okay, cool. Yeah, yeah, no worries. Okay. So, um, I am the new product owner for Agent Studio or agent builder with CAO, okay? Um, Bitten provided us a list. I don't know if you've spoken to Bitten at all before.
-Remote: No, I don't. Why don't you just. Okay, cool. Yeah, yeah, no worries. Okay. So, um, I am the new product owner for Agent Studio or agent builder with CDAO, okay? Um, Bitten provided us a list. I don't know if you've spoken to Bitten at all before.
-Microphone: of people that might use uh agents agent builder or any of our services. Okay, what I've written from the past from from his prior role. Oh, cool. okay. So what we're doing today is um Agent Studio
-Remote: of people that might use uh agents agent builder or any of our services. Okay. I I know bitten from the past from from his prior role. Oh cool. Okay. So what we're doing today is um Agent Studio
-Remote: was always grounded more of a canvas builder based system where you have to like drag and drop and things like that. And we've made a couple of upgrades to what Agent Studio is doing today and how it works. It's more agentic, we'll put it that way. Um, and what we're doing today is
-Microphone: was always grounded more of a canvas builder based system where you have to like drag and drop and things like that. And we've made a couple of upgrades to what Agent Studio is doing today and how it works. It's more agentic, we'll put it that way. Um, and what we're doing today is
-Remote: we're just trying to get some information um to help solidify like next year's road maps and where we need to take Agent Studio in the future or agent builder um and kind of just get from your perspective like what are you guys doing in this agent?
-Microphone: we're just trying to get some information um to help solidify like next year's road maps and where we need to take Agent Studio in the future or agent builder um and kind of just get from your perspective like what are you guys doing in this agent
-Microphone: world, um what are things at top of mind for you, like how do you monitor them, what's going well, things like that, right? So that we can go and go take this back and make some tweaks, adjustments, kind of bring some of those great things that are really
-Remote: world. Um what are things at top of mind for you, like how do you monitor them, what's going well, things like that, right? So that we can go and go take this back and make some tweaks, adjustments, kind of bring some of those great things that are really
-Remote: like stuck or that you're concerned about into what our road map is and just make sure we're staying along with customers and things. So actually so as much as I I mean I'm always happy to chat with folks. Um the thing is we we my team is um my team's been working very closely with with Chandra
-Microphone: like stuck or that you're concerned about into what our road map is and just make sure we're staying along with customers and. So actually so as much as I I mean I'm always happy to chat with folks. Um the thing is we we my team is um my team's been working very closely with with Tundra
-Microphone: did you meet Chandra? Yeah I'm trying to pull up his surname because it's really long. Okay. No that's fine. Do you concern it to me afterwards or whenever? Yeah, here, give me one second.
-Remote: do you know did you meet Chandra? Yeah I'm trying to pull up his surname because it's really long. Okay. Oh that's fine. you can send it to me afterwards or whenever. Yeah, yeah, give me one second.
-Remote: Um
-Microphone: Um
-Remote: So so the thing is so so my team
-Microphone: So so the thing is so so my team
-Remote: My team has not been using agent studio or agent builder at all. The chance because we've been building we've been when my my team is the quant team. We've been developing the agents but and deploying them in Chandra's sales assistance. Chandra is working very
-Microphone: my team has not been using agent studio or agent builder at all. The chance so because we've been building we've been when my my team is the team. We've been developing the agents and deploying them in Chandra's sales systems. Chandra is working very
-Microphone: basically the fusion team. We use like spot SDK for instance. Um but I my I my me and my team have not been been required to use agent builder to the studio because again, we're we're working with Chandra who's taking care of
-Remote: place the fusion team. We use like smart SDK for instance. Okay. Um but I my I my me and my team have not been been required to use agent builder or agent studio because again, we're we're working with Chandra who's taking care of
-Remote: a lot of that part of the staff. Okay, and Chandra is in in our technology org. So in the sales technology org here within markets. Oh, he's in markets. Okay, so Chandra is the one I should be talking to. I think so, yeah. I think he'll give you a lot more. I
-Microphone: a lot of that part of the staff. Okay, and Chandra is in in our technology org. So in the sales technology org here within markets. Oh, he's in markets. Okay, so Chandra is the one I should be talking to. I think so, yeah. I think he'll give you a lot more actually
-Microphone: give you my high level thoughts, but I don't think I'm going to be very that very helpful. Okay, but uh just since I got you, can we spend like 10 minutes. I want to hear your high level thoughts and then and then I'll go follow up with Chandra. Yeah. Yeah, I just like again, I I haven't used agent builder or agent
-Remote: give you my high level thoughts, but I don't think I'm going to be very that very helpful. Okay, but uh just since I got you, can we spend like 10 minutes. I want to hear your high level thoughts and then and then I'll go follow up with Chandra. Yeah. Yeah, I just like again, I I haven't used agent builder or agent
-Microphone: studio or those things. So I I'm not going to be very helpful on those. It's just across the whole ecosystem. I guess in terms of agents, like what are you guys doing today? What are some of your use cases? things like that? Yeah. Yeah, so at the moment so 2026, we've been really focused on delivering
-Remote: studio or those things. So I I'm not going to be very helpful on those ones. It's just across the whole ecosystem. I guess in terms of agents, like what are you guys doing today? What are some of your use cases, things like that? Yeah. Yeah, so at the moment so 2026 we've been really focused on delivering
-Remote: Q&A, you know, data analytical Q&A type type agents. So you know, and that's that's in the sales assistant that Chandra builds
-Microphone: Q&A, you know, data analytical Q&A type type age. So you know, and that's that's in the sales assistant that Chandra builds.
-Microphone: built. My team I've been I've been been building and testing and deploying agents within the cells system framework.
-Remote: built. My team have been have been been building and testing and deploying agents within the cell system framework that Chandra has has has created. Okay. Again, using he is using Smar Decay as for the, you know, the orchestrator and the
-Microphone: Okay. Again, using smart he is using smart decay as for the, you know, the orchestrator and the harness. Okay, cool. And because that's all on the back end of the agent builder anyway, so that totally I. Uh the agent builder is built off of smart
-Remote: on markets. Okay, cool. And because that's all on the back end of agent builder anyway, so that totally I get it.. Um, the agent builder is built off of smart SDK. So it's like you can do all that stuff and then if you want to go do additional, you go over to smart SDK.
-Remote: How many agents are we talking about?
-Microphone: Okay, so it's like you can do all that stuff and then if you want to go do additional, you go over to smartest, okay. How many um agents are we talking about.
-Microphone: at the moment, I think they're about 40, something like that. 40. Okay, cool. And are those all are there they're like in production actually running now or you okay? Yeah, yeah. Cool. And
-Remote: At the moment, I think they're about 40, something like that. Oh, 40. Okay, cool. And are those all are there they're like in production actually running now or you're building okay? Yeah, yeah. Cool. Uh
-Microphone: Um
-Microphone: All right, 40 and how many are you are you think you're going to have a ton, I'm assuming if you're already a 40? Yeah, exactly. exactly. I mean in in tennis we're going to consolidate some and the the the the the ecosystem of the most respectable. but yeah, we're going to I mean we we've really only
-Remote: All right, 40 and how many are you are you think you're going to have a ton, I'm assuming if you're already at 40. Yeah, exactly. exactly. I mean in in Venice we're going to consolidate some and the the the the sort the the ecosystem of them I suspect will evolve. but yeah, we're going to I mean we we've really only
-Remote: on board probably 20, 30% of what we want to be on board there. Okay. Cool. But again, 2026 was very much focused on the kind of Q&A, you know, like agents like MCP servers and skills and those things that allow our our self system
-Microphone: on board probably 20, 30% of what we want to be on board that. Okay. But again 2026 was very much focused on the kind of Q&A, you know, like agents like MCP servers and skills and those things that allow our our self
-Microphone: UI to be able to answer questions to our sales. right? Like that's sort of like the first step. But going into 2027, you know, they call sorry, sorry sorry. they call that what we've been doing I guess type A agents, right? We've been very much into
-Remote: UI to be able to answer questions to our sales. right? Like that's sort of like the first step. But going into 2027, you know, they call sorry, sorry before I go on. they call that what we've been doing I guess type A agents, right? We've been very much in
-Remote: type A agents.
-Remote: What we're moving to very quickly in 2027 is, of course, we'll continue to evolve and expand those type A agents. But what we're moving to is now trying to start to put together the type B agents, which is like taking actually taking actions, automating workflow
-Microphone: What we're moving to very quickly in 2027 is, of course, we'll continue to evolve and expand those type A agents. And what we're moving to is now trying to start to put together the type B agents, which is like taking actually taking actions, automating workflow
-Microphone: that kind of thing.
-Remote: that kind of thing. Real magic. Okay. Yeah, exactly, exactly. Definitely very much where we see the value really being created. Okay. And from your viewpoint, since you're kind of like running this whole thing, like what are our like
-Microphone: real magic. Okay. Yeah, exactly, exactly. Definitely very much where we see the value really being created. Okay. And from your viewpoint, since you're kind of like running this whole thing, like what are our like what's our what are signs
-Remote: What are what are signs to you that like this program's going well? Like how do you how do you make sure and monitor that this stuff is like working? It's in in line with what you're thinking and things like that. Yeah, so I mean obviously there is the regular tech product support of like, you know, is it
-Microphone: to you that like this program's going well, like how do you how do you make sure and monitor that this stuff is like working, it's in in line with what you're thinking and things like that. Yeah, so I mean obviously there is the regular tax support of like, you know, is it off whatever, but in terms of in
-Remote: but in terms of in terms of um in terms of the agents, so we have right now there is a there's a capability inside of the self system that built. just kind of like the agent studio kind of agent training ground. Excuse me agent training ground.
-Microphone: in terms of um in terms of the agents, so we have right now there is a there's a capability inside of self system that built which is kind of like the Asian studio kind of Asian training round. Excuse me Asian training round type thing. So
-Remote: type of thing. So so I'm very I'm very keen on my with my team to have to have a proper model development or maybe agent development life cycle around this stuff. So like making sure they put down a battery of evals before they start building the agent. Make sure that they're running that make sure that that battery of eval
-Microphone: So I'm very I'm very keen on my with my team to have to have a proper model development or maybe agent development life cycle around this stuff. So like making sure they put down a battery of evals before they start building the agent. Make sure that they're running that make sure that that battery of evals gets run every time
-Remote: gets run. Every time they're tweaking the agent, you know, they're improving it. And then we know we have a threshold for releasing these things into production. And then once they're in production. The thing is at the moment, we've got the generic that are provided by the smart SDK. Yeah. One of the places where I think that we we we're fully
-Microphone: they're tweaking the agent, you know, they're improving it. And then we know we have a threshold for releasing these things into production. And then once they're in production, the thing is at the moment, you've got the generic that are provided by the smart CK. Yeah. One of the places where I think that we're we're falling down at the moment is that
-Microphone: we don't really have a good ongoing performance monitoring for these things, but what we have generic ongoing performance monitoring which is like is a judge.. Thank you.
-Remote: down at the moment is that we don't really have a good ongoing performance monitoring for these things, but what we have generic ongoing performance monitoring which is like a judge type.
-Microphone: But I'm sure there's a lot more we could be doing in terms of ongoing performance monitoring. We do have um, sales people giving, you know, thumbs ups and thumbs downs and those and and and providing, you know, chat responding to the agent response. Sometimes with their
-Remote: But I'm sure there's a lot more you could be doing in terms of ongoing performance monitoring. We do have um, sales people giving, you know, thumbs ups and thumbs downs and those and and and providing, you know, chat responding to the agent response. Sometimes with the
-Microphone: that. Um, but I think that we could be doing a lot better job on.
-Remote: back. Um, but I think that we could be doing a lot better job with ongoing.
-Microphone: Are you looking at this stuff like real time? Like do you look at a dashboard and a reporting board of like what's going on in your world? Like you know I'm our the the product team. So you should also talk to it. I don't know if you talk to Sasha. I haven't talked
-Remote: Are you looking at this stuff like real time? Like do you look at a dashboard and a reporting board of like what's going on in your world? Like you know So I our the the product team. So you should also talk to I don't know if you talked to Sasha. I haven't talked
-Remote: to anybody. You're the first one in my group, so if you got names, please send them over. I'm even now. So Sasha is the tech lead and then Sasha is the product lead on the sales assistant. Sasha is is very much on top of the the the thumbs down, the feedback
-Microphone: anybody. You're the first one in my group. so if you got names, please send. So it's Sasha. So it's Sasha is the tech lead and then Sasha is the product lead on the sales assistant. Sasha is is very much on top of the the the thumbs down, the feedback
-Remote: those things and also the generic that come from again compromised, okay? Um but we're all very keen on the idea that those generic. I mean sometimes they sometimes they think that the response is good because it you know because it's grammatically correct, because it sounds
-Microphone: that those things and also the generic that come from against compromised. Um but we're all very keen on the idea that those generic. I mean sometimes they sometimes they think that the response is good because it you know because it's grammatically correct, because it sounds
-Remote: plausible, but in reality because we're dealing with really technical topics like, you know, we're here on the trading floor, right? talking about in some cases really complex derivative instruments and all this stuff. like the answer can sound completely plausible but completely be absolute nonsense.
-Microphone: plausible but in reality because we're dealing with really technical top topics like you know we're here on the trading floor right talking about in some cases really complex derivative instruments and all this stuff like the answer can sound completely plausible but completely absolute nonsense.
-Remote: Got it. Okay, totally makes sense. Okay. Um
-Microphone: Got it. Okay, totally makes sense. Okay. Um
-Remote: Okay. And um
-Microphone: Okay. And um
-Remote: You wouldn't, so say um, Agent Bill, uh, you're just using the smart SDK, you have no reason to
-Microphone: You wouldn't, so say um, Agent Bill uh, you're just using the smart SDK, you have no reason to I don't think you would ever come into agent builder itself and try to your people try to build agents. You would always
-Remote: I don't think you would ever come into agent builder itself and try to your people try to build agents. You would always be using the smart SDK and kind of going that route. Correct. But but I there has been some, um, just one second. Yeah, correct. But there has been some, you know, for
-Microphone: be using the smart SDK and kind of going that route. Correct. But but I there has been some um just like yeah, correct. but there has been some, you know, for sure we we we're definitely when we when we deploy the when when we
-Remote: sure we we're we're definitely when we when we deploy the when when we're building the agent, there's a gooey inside of the cells system that Chandra has provided for us. Okay. But so I mean if if that gooey ended up becoming something else or
-Microphone: building the agent. there's a gooey inside of the sales system that Chandra has provided for us. Okay. But so I mean if if that gooey ended up coming something else or if there was a I mean certainly certainly by no means do I think that the one that Chandra has built is like the final
-Remote: if there is a I mean certainly certainly by no means do I think that the one that Chandra has built is like the final solution here. if there was some firm wide solution that was able to provide to be provided to us and Chandra could stop building it for himself. That that's definitely helpful
-Microphone: solution here. if there was some firm wide solution that was able to provide to be provided to us and Chandra could stop building it for himself. That that's definitely helpful. That is definitely useful. Okay, because yeah, so the that's kind of what we're here. It's like what we're doing.
-Remote: is definitely useful. Okay, because yeah, so the that's kind of what we're here like what we're doing, right? We're providing the firm wide infrastructure to build agents. right? Yeah. Um which we just did in uh right before Thanksgiving.
-Microphone: Yeah. We're providing the firm wide infrastructure to build agents. Right? Yeah. Um which we just did in uh right before Thanksgiving uh or at the beginning of the month, uh we released a hosting piece where now you can get
-Remote: uh or at the beginning of the month, uh we released a hosting piece where now you can get a URL that to rate to the API, right? So you can go and like test it. It's kind of like a temporary hosted solution, right? Um and you'll be able to
-Remote: actually do that like permanently, like get a right from us, right? So the idea is is
-Microphone: a URL that to rate to the API, right? So you can go and like test it. It's kind of like a temporary hosted solution, right? Um, and you'll be able to eventually do that like permanently, like get a right from us, right? So the idea is is
-Remote: business people or business plus people or people that don't have development teams or don't want to spend their cycles on these things.
-Microphone: business people or business plus people or people that don't have development teams or don't want to spend their cycles on these things.
-Microphone: We're going to try to provide a lot of that as a firm wide solution and you just tap into it through the SDK.
-Remote: We're going to try to provide a lot of that as a firm wide solution and you just tap into it through the SDK.
-Microphone: fancy. So so how would the how would the development path work then? Like so so at the moment we so we have a federated model meaning that, you know, my team is building right we're moving towards my team development and publishing plugins, but we're not quite there yet.
-Remote: . So so how would the how would the development path work then? Like so so at the moment we so we have a federated model, meaning that, you know, my team is building, right, we're moving towards my team developing and publishing plugins, but we're not quite there yet.
-Remote: Okay we're developing, you know, MCPs and skills and these things, right? How would your process work if I if my team wanted to develop these things and then Chandra needed to import them into his sales system.
-Microphone: with developing, you know, MCPs and skills and these things, right? And how would your process work if I if my team wanted to develop these things and then Chandra needed to import them into his cell system. Okay, cool. So, um we have a
-Remote: Okay, cool. So, um, we have a MC we have a directory, MCP skills directory, there's a tools directory, a plugins directory, right? And what happens is you go build these tools, skills, whatever the MCPs, you write
-Microphone: MC we have a directory. MCP skills directory, there's a tools directory, a plugins directory, right? And what happens is you go build these tools, skills, whatever the MCPs, you register them in the directory. Yeah. Right? Yeah. And then
-Remote: in the directory. Right? And then through this smart SDK, you can then pull a catalog of everything in the directory. Oh see that that's what's already doing. When we go to the to the UI the the sort of training ground and the onboarding thing. We go to
-Microphone: through this smart SDK, you can then pull a catalog of everything in the directory. Oh, I see, that that's what Chandra is already doing. When we go to the to the UI, you have the the sort of training ground and the onboarding thing. When we go to his UI, we can we we have to have published
-Remote: is UI, we can we we have to have published our squad. We don't have to we're soon enough you're going to have to. but we can import those MCPs and skills. We can't import the whole plugin yet but I know he's working on it over the next few weeks. and but we can import the MCPs and the skills from the
-Microphone: we don't have to we soon enough you're going to have to. but we can import those MCPs and skills. We can't import the hubs login yet but I know he's working on it over the next few weeks. but you can import the MCPs and the skills from the plugin into his thing. Okay, cool. that's
-Remote: again into his thing. Okay, cool. So that so that's that's the same pattern. so then the the separate question is is so right now the development the sort of development life cycle is is like a bit it's a bit clunky at the moment because
-Microphone: So that's that's the same pattern. I so then the the separate question is, is so right now the development, the sort of development life cycle is is like a bit, it's a bit clunky at the moment because because like let's say my team
-Remote: Because like let's say my team, let's say somebody builds a plugin, right? to one of my team. They publish it to the marketplace, then let's say Sasha imports that plugin and runs the. If if the plug if he runs those
-Microphone: let's say somebody build a plugin, right? Uh it's one of my team. They publish it to the marketplace, then let's say Sasha imports that plugin and runs the eval. If if the plug if he runs those evals and the plugin's terrible, right? If the if the
-Remote: and the plugin's terrible, right? If if the scores on those are really bad, then Sasha then has to go back to my team, say, hey, can you make these changes? Then they make the changes, then they republish the plugin and he imports the new version of the plugin, then he wrote
-Microphone: on those are really bad. Then then has to go back to my team, say, hey, can you make these changes? Then they make the changes, then they republish the plugin, then he impose the new version of the plugin, then he runs the. you see what I mean? It's very very terrible.
-Remote: the I mean it's a very very development process, right? So I guess what would be what's ideal is if my team can own the I mean the the plugin or the agent developer or whatever should be the one to define the
-Microphone: process, right? So I guess what would be what's ideal is if my team can own the if my I mean the the the or the agent developer or whatever should be the one to define the for their own stages, right?
-Remote: for their own agent, right? They should be the agent developers should define the for their, right? So then so at the time of developing the agent. this is what what we can do in Chandra's tool right now. breaks when you do the plug in import thing. At the time
-Microphone: they should be the agent developer should be finding the item, right? So then so at the time of developing the agent, this is what what we can do in Chandra's tool right now. breaks when you do the plugin import thing. At the time of development, we as we're developing the plugin, we
-Remote: of development which as we're developing the plugin, we should be able to define those and then run, you know, the as you're developing the plugin to the point at which it gets good enough and then you can say okay cool publish the plugin and then Chandra
-Microphone: to be able to define those, sit and then run, you know, the as you're developing the plugin to the point at which it gets good enough and then you can say, okay, cool, publish the plugin and then Chandra imports it and then Chandra doesn't have to deal with the eBal step.
-Microphone: of the agent because the plugin has been deployed with the, you know, just like with regular old software, right? Like you you have software developer writes their unit tests, right? But then Chandra
-Remote: And then Chandra doesn't have to deal with the step of the agent because the plugin has been deployed with the, you know, just like with regular old software, right? Like you you you have software developer writes their unit tests, right? And but then Chandra
-Remote: owns and this is currently the case, but Chandra owns the then would then own the well Sasha or whatever, would own the integration testing of that thing into the overall cell system, right? Because we've seen we've seen example well we we we are concerned
-Microphone: owns and this is currently the case, but Chandra owns the then would then own the or Sasha or whatever, would own the integration testing of that thing into the overall cell system, right? Because we've seen we've seen example of well we we we are concerned about
-Remote: about examples where um where somebody like um where somebody adds a new plugin to the cell system and the that plugin, that agent is performing really well, but the routing instructions for that agent are such that they start to stick
-Microphone: examples where um where somebody like um where somebody adds a new plugin to the cell system and that that plugin, that agent is performing really well, but the routing instructions for that agent are such that they start to steal
-Microphone: questions from from agents that are already published in the cell system. Do you understand what I mean? Like the limit case would be I
-Remote: questions from from agents that are already published in the cell system. Do you understand what I mean? Like the limit case would be I
-Microphone: Okay.
-Microphone: Huh?
-Microphone: I love.
-Microphone: Oh my gosh. Hey man. Sorry about that. I had to run. No worries. You're really struggling over that. Yeah, it is. I'm gonna literally report it right after this.
-Remote: Oh my gosh. Hey man. Sorry about that. I had to run. No worries. You're really struggling over that. Yeah, it is. I'm going to literally report it right after this. Okay, cool. Um, wait, hold on. uh because of that I lost my train
-Microphone: Okay, cool. Um, wait, hold on. uh, because of that I lost my train of thought. What were we talking about? Okay, so I was saying that we're talking about the whole development life cycle, right? Yes, yes, yes, yes. So are we saying at the moment it's a bit clunky between, you know,
-Remote: time. What were we talking about? Okay, so I was saying that we were talking about the whole development life cycle, right? Yes, yes, yes, yes. So I I was saying at the moment it's a bit clunky between, you know, my team if we we don't do this right now but like it's soon enough it's going to be the case. My team writes a plugin
-Microphone: my team if we we don't do this right now but like it's soon enough it's going to be the case. My team writes a plug in, we we publish it to the marketplace. imports it. If it sucks, then he has to come back to us, we change it, put it to back to the marketplace. He imports it again, right? The the problem
-Remote: we we publish it to the marketplace. Chandra imports it. If it sucks, then he has to come back to us, we change it, put it to back to the marketplace. He imports it again, blah blah blah, right? The the problem there being that the plugin does not own the. He's not he's not
-Remote: subject to e-valgating before being published to the marketplace, right? Yeah.
-Microphone: being that the plugin does not own the. is not is not subject toting before being published to the marketplace, right? Yeah.
-Microphone: So the evals happen inside of the cell system on in the onboarding like in the onboarding process, in the onboarding flow, sorry. Um, so that's just that we have to do that. And that's fine for now because we just need to get it done. But
-Remote: So the evals happen inside of the cells system on in the onboarding like in the onboarding process, in the onboarding flow, sorry. Um, so that such that we have to do with that. And that's fine for now because we just need to get it done. But I
-Remote: ideally if we're going to start building publishing these plugins, we should have a some sort of studio or some sort of place where we can go to develop these plugins where the plugin developer defines the eBs for their plugin, their agents, whatever, right? Such that then when they're developing that
-Microphone: ideally if we're going to start building publishing these plugins, we should have a some sort of studio or some sort of place where we can go to develop these plugins where the plugin developer defines the for their plugin, their agents, whatever, right? Such that then when they're developing the
-Remote: plugin they can run those, they can see the leaderboard, they can change the plugin, they can upgrade it, make it better. and up to the point where it it passes their and then they can then they publish it to the marketplace, right? And then Chandra or the cell system doesn't need to implement those
-Microphone: plugin, they can run those, they can see the leaderboard, they can change the plugin, they can upgrade it, make it better. and up to the point where it it passes their and then they can then they publish it to the marketplace, right? And then Chandra, or the cell system doesn't need to implement those
-Remote: they can say something that's that's that's taken from the marketplace. they obviously they can they can inspect the scores, you know, how good is it blah blah blah before they import it. but they then don't have to worry about the first step which is the building of that thing. What I was saying then though is that
-Microphone: they can say something that's that's that's taken from the marketplace. they obviously they can they can inspect the scores, you know, how good is it before they import it. but they then don't have to worry about the first step which is the building of that thing. What I was saying then though is that
-Microphone: there's there's a lot of integration testing that we do when we pull in that agent into the cell system, that's then a multi agent system, right? We said 40 I think there's actually more like 60 agents at this point right
-Remote: there's there's a lot of integration testing that we do when we pull in that agent into the cell system, that's then a multi agent system, right? We said 40 I think there's actually more like 60 agents at this point right
-Microphone: And now the the second phase of onboarding in the cell system is an integration testing thing. So once you pass the emails, right, once you say your agent works, like I ask this question, it gives me the right answer, right? Once you figure out the stuff. The next question is, if I ask
-Remote: Now the the second phase of onboarding in the cell system is an integration testing thing. So once you pass the eval, right? Once you say your agent works, like I ask this question, it gives me the right answer, right? Once you finish up. The next question is, if I ask
-Microphone: ask the question to the cells assistant, does it root my question to the right agent, right? Does my agent get the question or does somebody else's agent.
-Remote: ask a question to the cells system, does it root my question to the right agent, right? Does my agent get the question or does somebody else's agent get the question.
-Remote: So that we've got this kind of integration routing testing, right? That's the part that I suspect still needs to live inside of cell system, right? Because it's specific to the to the application into which that plugin is imported, right? Yeah, yeah, absolutely. That makes sense to me.
-Microphone: So that we've got this kind of integration routing test thing, right? That's the part that I suspect still needs to live inside of cell system, right? Because it's specific to the to the application into which that plugin is imported, right? Yeah, yeah, absolutely. That makes sense to me.
-Remote: Yeah. Very cool. So so both of those things have been built out by Chandra in the cell system, but the first part, again, the plug-in development one, that seems to be a real opportunity to federate that and and again, because the actual process at the moment is really clunky.
-Microphone: Yeah. Very cool. So so both of those things have been built out by Chandra in the cell system, but the first part, again, the plug-in development one, that seems to be a real opportunity to federate that and and again because the actual process at the moment is really clunky.
-Remote: Okay. Um and just to throw on top of that, I don't this doesn't fully solve that problem but our MC the directory that we have for the plugins, there is a way to contribute back.
-Microphone: Okay. Um and just to throw on top of that, I don't this doesn't fully solve that problem but our MC the directory that we have for the plugins, there is a way to contribute back.
-Microphone: Right? So, um, if you register the plugin, like one person registers it and then another team goes and uses it, as long as they're tagged correctly in the directory, you can contribute back to that same plugin. Okay, okay. So so but
-Remote: right? So, um, if you register the plugin, like one person registers it and then another team goes and uses it, as long as they're tagged correctly in the directory, you can contribute back to that same plugin. Okay, okay. So so but
-Microphone: at the moment that would seem to be a bit of a sort of slightly ass backwards way of doing it, right? Because like like we publish the plugin, we import it to the cell system, we run all the eval, once we've got something that's really good, in the cell system you're saying we can then publish that plugin back to the to the
-Remote: Yeah, at the moment that would seem to be a bit of a sort of slightly ass backwards way of doing it, right? Because like like we publish the plugin, we import it to the cell system, we run all the evals once we've got something that's really good. In the cells assistant, you're saying we can then publish that plugin back to the to the
-Microphone: marketplace so that the version that's in the sales system matches the one with with the marketplace. I agree with you, but you know, that's better. That's that's definitely a lot better. Yeah. But like I think in sort of target state, right? you want to have this, you know, the plugin development, agent development, whatever it is.
-Remote: marketplace so that the version that's in the sales assistant matches the one with with the marketplace. I agree with you, but you know, that's better. That's definitely a lot better. Yeah, but like I think in sort of target state, right? you want to have this, you know, the plugin development, agent development, whatever it is.
-Remote: be agnostic of the consumer of that thing, right? Yeah. And I'll be able to run our own. I've delivered this agent, this plugin whatever, and I've got these and I set these evals and here are my scores and I can set I can give that out as an atomic unit of
-Microphone: be agnostic of the consumer of that thing, right? Yeah. And be able to run our own. I've delivered this agent, this plugin whatever and I've got these and I set these and here are my scores and I can set I can give that out as an atomic unit of
-Remote: intelligence and say people can use it and they can also see, you know, what what my scores were, right? And then I don't have to worry too much about the downstream consumer. Yeah, yeah I totally I totally get it. Um how many do you have a big development team working on this?
-Microphone: intelligence and say people can use it and they can also see, you know, what what my supports were, right? And then I don't have to worry too much about the downstream consumer. Yeah, yeah I totally I totally get it. Yeah. Um how many do you have a big development team working on this?
-Remote: There's there's about there's close to 20 people in my team. So most of them have built an agent somehow. Um but it's not their full-time job. Um Chandra, I don't know how many people Chandra is. Not that many, but um to build out the kind of orchestrator and
-Microphone: There's there's about there's close to 20 people in my team. So most of them have built an agent somehow. Um but it's not their full-time job. Um Chandra, I don't know how many people Chandra is. Not that many, but um to build out the kind of orchestrator
-Microphone: UI and all that. I'm just wondering like in terms of like say everything we have in CDAO, the AI Studio stuff, like everything from building, testing, eval, all that stuff, right? Would would you want to come over and use our tooling as
-Remote: UI and all that. I'm just wondering like in terms of like say everything we have in CDAO, the AI Studio stuff, like everything from building, testing, eval, all that stuff, right? Would would you want to come over and use our tooling? Is
-Remote: my question. I think we just need to we do need to do some analysis of like what's in the we like what's in the cell system right now. We need to do do a bit of a side by side comparison of like okay, these are the capabilities we have. What capabilities do you have? If you are obviously like, you know, if it's good enough, then we can just
-Microphone: question. I think we just need to we do need to do some analysis of like what's in the we like what's in the cell system right now. We need to do do a bit of a side by side comparison of like okay, these are the capabilities we have. What capabilities do you have? If you are obviously like, you know, if it's good enough, then we can just
-Remote: if not, you know, you've got a bit of a road map. Yeah, but it's literally just on that, right? You're not like, hey, we have to use our sales assistant like No, no no. I mean obviously our we want our end users to use the sales assistance. That's what's been the that's the product.
-Microphone: if not, you know, you've got a bit of a road map. Yeah, but it's literally just on that, right? You're not like, hey, we have to use our sales assistant like. No, no no. I mean obviously our we want our end users to use the sales assistance. That's what's been the that's the product.
-Remote: built out. But from my team's perspective, how we develop these things, I we just want the best tooling. Okay, totally cool. Okay, love it. Um, all right, so then um there's all that. um on top of just the FYI to you, in Q1 we're going to be working on a control
-Microphone: build up. But from my team's perspective, how we develop these things, I we just want the best tooling. Okay, totally cool. Okay, love it. Um, all right, so then um there's all that. um on top of just the FYI to you, in Q1 we're going to be working on a control
-Remote: tower I think that matters to. What does that mean? Yeah, see that's what it so it's literally like think of a control tower in an airport, right? Um you have a million planes landing. You have a million planes taking off. It's the same thing for agents. What's running today?
-Microphone: tower. I think that matters. What does that mean? Yeah, see that's what it So it's literally like think of a control tower in an airport, right? Um you have a million planes landing. You have a million planes taking off. It's the same thing for agents. What's running today?
-Remote: When is it running? When is it scheduled? What's going on? The idea is to be able to observe everything that's going on in your book of work or your line or all of that so that you can see what's going like you need to be able to see the day to day, right? They can't just be running
-Microphone: When is it running? When is it scheduled? What's going on? The idea is to be able to observe everything that's going on in your book of work or your line or all of that so that you can see what's going like you need to be able to see the day to day, right? They can't just be running
-Microphone: Oh. Sorry, sorry. let me just be really precise. So you're talking about this is once the agent is in production and it's running and I can see in real time all of the questions coming in and how well whether they respond to you and how are they taken all that. this is not
-Remote: . Sorry, sorry, let me just be really precise. So you're talking about this is once the agent is in production and it's running and I can see in real time all of the questions coming in and how whether they were responsible how are they taken all that. this is not
-Microphone: pre-deployment, right? This is supposed to. Yeah, definitely. So yeah, I mean again, and the team have built that stuff out for themselves or like they're using the capabilities around telemetry and those things, but there's definitely some UI that's been
-Remote: pre-deployment, right? This is this is post post deployment. Yeah, definitely. So yeah, I mean again, and the team if if build that stuff out for themselves or like they're using this my SDK capabilities around telemetry and those things, but there's definitely some UI that's been
-Remote: bill out that that could easily be federated I'm sure. Yeah, and the thought there is if you're using the smart SDK, you're just going to register through the smart SDK and then you'll go to like agent builder and all your agents will be sitting there.
-Microphone: bill out that that could easily be federated I'm sure. Yeah, and the thought there is if you're using the smart SDK, you're just going to register through the smart SDK and then you'll go to like agent builder and all your agents will be sitting there.
-Microphone: the ones that are running when and where and you'll just be able to see the visuals. This is what's going on, right? Yeah, good stuff. Very cool. Cuz I think that's what's going to happen more and more. We're going to have fleets of agents running around and everybody needs to know what's going on, right? Yeah, yeah, for sure. And I know one of the reasons the smartest
-Remote: the ones that are running when and where and you'll just be able to see the visuals. This is what's going on, right? Yeah, good stuff. Very cool. Cuz I think that's what's going to happen more and more. We're going to have fleets of agents running around and everybody needs to know what's going on, right? Yeah, yeah, for sure. And I know one of the reasons the smart is to keep
-Remote: was kind of mandated was because we also as a firm need to have some some telemetry and some some visibility onto what are all the agents in the firm doing. So totally understand. Yeah, that sounds good. Again, I'm I'm not the product owner of this thing. So I run the team. So I I should
-Microphone: was kind of mandated was because we also as a firm need to have some some telemetry and some some visibility onto what are all the agents in the firm doing. So totally understand. Yeah, that sounds good. Again, I'm I'm not the product owner of this thing. So I'm on the quantum. So I I should
-Remote: probably be looking at the stats of these things a little bit more, but honestly Sasha, the product owner is really the one that's on top of the stats of this stuff. My team are like the quant like you know technical people building it. Okay, yeah, yeah, no worries. So you don't really look at like the day-to-day running like how these are
-Microphone: probably be looking at the stats of these things a little bit more. but honestly Sasha, the product owner is really the one that's sort of the stats of this stuff. In my team are like the quant like you know technical people building. Okay, yeah, yeah, no worries. So you don't really look at like the day-to-day running like how these are
-Remote: That's not only because this is only because this is one of 40 projects going on in my team. the sales assistant is one of like 40 things going on in my team and Sasha's the full-time product owner. Okay, got it. Okay. Oh, totally cool. Um and then my last
-Microphone: That's not really this is this is one of 40 projects going on in my team and the sales system is one of like 40 things going on in my team and Sasha is the full-time product owner. Okay, got it. Okay, so totally cool. Um and then my last
-Remote: thing is really just around um studio itself. Um so we're also redefining studio uh there'll be something coming out maybe this week or next week whenever the change freeze goes up. Um so what we're doing it's more intent based now.
-Microphone: thing is really just around um studio itself. Um so we're also redefining studio. uh there'll be something coming out maybe this week or next week whenever the change freeze goes up. Um so what we're doing it's more intent based now.
-Microphone: on the build portion of this, okay? When you go and build, what you're going to do now is instead of filling out a form, this is what we're doing, that kind of thing. You're just going to type type in your goal. What's the end goal? What are you trying to do? Okay. Okay?
-Remote: on the build portion of this, okay? When you go and build, what you're going to do now is instead of filling out a form, this is what we're doing, that kind of thing, you're just going to type type in your goal. What's the end goal? What are you trying to do? Okay. Okay?
-Remote: So think about it like this. Me, Darren is trying to build a weekly highlights email that goes out to all the stakeholders. Right? Uh I'll have literally a box that you type that in and underneath it just keeps adding more. What should what is
-Microphone: So think about it like this. Me, Darren is trying to build a weekly highlights email that goes out to all the stakeholders. Right? I'll add literally a box that you type that in and underneath it just keeps adding more. What should what is
-Remote: successful fight. What is good? What should this never do? You keep filling it out and it's automatically filling out the things that you're going to need to build this. So what do I mean by that? I mean it's going to give you the right name, the right descriptions
-Microphone: successful fight. What is good? What should this never do? You keep filling it out and it's automatically filling out the things that you're going to need to build this. So what do I mean by that? I mean it's going to give you the right name, the right descriptions
-Remote: going to give you the right model you might want to use. and when you go to the next step, it's going to say, hey, we noticed you mentioned Jira and confluence. So maybe you want to use this MCP server for the Jira confluence, right? And then it also says, oh, you mentioned
-Microphone: going to give you the right model you might want to use. And when you go to the next step, it's going to say, hey, we notice you mentioned Jira and confluence. So maybe you want to use this MCP server for the Jira confluence, right? And then it also says, oh, you mentioned
-Remote: highlights, well, on the skills directory, we found it highlights builder skills. Is this the right one? It's kind of that idea of recommending. it's almost like a wizard workflow to get you from zero to like now I have a template I can start from which is really useful
-Microphone: highlights, well, on the skills directory, we found a highlights builder skill. Is this the right one? It's kind of that idea of recommending it's almost like a wizard workflow to get you from zero to like now I have a template I can start from which is really useful
-Remote: on top of the fact that once you do that, you can go to the view it is today, which is like a canvas, which is kind of like useless at the moment. But you can also export all of that so that you can then take it off in the smart SDK.
-Microphone: on top of the fact that once you do that, you can go to the view it is today, which is like a canvas, which is kind of like useless at the moment. But you can also export all of that so that you can then take it off in the smart SDK.
-Microphone: Cool. Right. So it's kind of like a template builder almost. Yeah, I don't know how I I I I have to see because so that sounds great if you're like a random random non-technical person who wants to build this thing. I think for my team where we're
-Remote: Cool. Right? So it's kind of like a template builder almost. Yeah, I don't know. I I I I have to see because so that sounds great if you're like a random random non-technical person who wants to build this thing. I think for my team where we're
-Remote: very technical people who are building these agents and we need all of the really detailed evals and all that sort of stuff. Yeah. I mean, I could be wrong, but it sounds like this is more more aimed at a non-technical audience. It's a mix. It's like a business person plus.
-Microphone: very technical people who are building these agents that we need all of the really detailed emails and all that sort of stuff. Yeah, I mean, I could be wrong but it sounds like this is more more aimed at a non-technical audience. It's a mix, it's like a business person plus
-Microphone: I would call it maybe, like um, it's more of a like a someone like me. I'm in VS code all day long now. I'm in all day long, right? But like I would probably want to use this because it helps me instantly figure out my MCPs and all that stuff, right?
-Remote: I would call it maybe like um, it's more of a like a someone like me. I'm in VS code all day long now. I'm in cloud all day long, right? Like I would probably want to use this because it helps me instantly figure out my MCPs and all that stuff, right?
-Remote: And I don't have a dev team behind me, so then I can get a URL to like kind of play with it and test it and all that kind of stuff. Gotcha. Right? Um so
-Microphone: And I don't have a dev team behind me, so then I could get a URL to like kind of play with it and test it and all that kind of stuff. Gotcha. Right? Um so
-Microphone: Don't don't throw it out the door but just know like, hey, maybe maybe a product person now might be able to do something that a super technical person, you know, you used to need to do. You know what I mean? Okay, yeah, makes sense. makes a lot of sense. I'm sure Sasha would be right
-Remote: don't don't throw it out the door but just know like, hey, maybe maybe a product person now might be able to do something that a super technical person, you know, you used to need to do. You know what I mean? Okay, yeah, makes sense. makes a lot of sense. I'm sure Sasha would be very
-Remote: on this. And yeah, it's like well, we'll see. I mean the the the space of this stuff is obviously everybody saying, you know, it's moving very fast and all this stuff. But like I think that at the moment we've got we've got a few different patterns of the agent development like my my team is sort of
-Microphone: on this. And yeah, it's like well, we'll see. I mean the the the space of this stuff is obviously everybody saying you know it's moving around fast stuff. but like I think that at the moment we've got we've got a few different patterns of the aging development. like my my team is sort of
-Microphone: the charge a bit on developing these agents. But that's because, you know, we're all technical people, we're all kind of in the weeds on this stuff. I'm sure over time that we will start to move towards agents that are more like there's no reason Sasha couldn't build with your tool
-Remote: the charge a bit on developing these agents. But that's because, you know, we're all technical people, we're all kind of in the weeds on this stuff. I'm sure over time that we will start to move towards agents that are more like I mean there's no reason Sasha couldn't build with your tool
-Microphone: build a bunch of the agents that are being on board at the moment, right? Like that sounds good. Again, it's not it's not for me and my team, but I think Sasha would love it. Okay, cool. All right, um anything else that you can tell me? Anything you might need next year, anything you guys are looking for that like
-Remote: going to build a bunch of the agents that are being on board at the moment, right? Like that sounds good. Again, it's not it's not for me and my team, but I think Sasha would love it. Okay, cool. All right, um anything else that you can tell me, anything you might need next year, anything you guys are looking for that like
-Remote: hey, if we solve this gap, you could come over and just start using our you know what I mean? Like Yeah, I mean I honestly I I think just come and take come and show us and then you and we can we can take a look on the side by side. You grab some time with me and Chandra and Sasha maybe and we can just kind of
-Microphone: hey, if we solve this gap, you could come over and just start using our you know what I mean? Like Yeah, I mean I honestly I I think just come and take come and show us and then you and we can we can take a look kind of side by side. You perhaps in time with me and Chandra and Sasha maybe and we can just kind
-Remote: go through and see. Like there's there is someone from the fusion team who's kind of embedded with Chandra at the moment. So I believe we everybody we are I believe we are like giving a lot of feedback to the fusion team. I'm primarily around SmarK in Venice. Okay.
-Microphone: go through and see. Like there there is someone from the fusion team who's kind of embedded with Chandra at the moment. So I believe we everybody we are I believe we are like giving a lot of feedback to the fusion team. I'm primarily around S. Okay.
-Microphone: believe there's there's quite good connectivity. Like we're we're very old friends with Grant McKenzie, do you know Grant? Yeah, yeah, yeah. Grant. Yeah, so like we're all very old friends with Grant. So like we've been pretty pretty in pretty good touch there. I'm sure and Sasha I'm sure they haven't seen the latest. Okay, cool. Yeah.
-Remote: I believe there's there's quite good connectivity. Like we're we're very old friends with Grant McKenzie, do you know Grant? Yeah, yeah, yeah. Grant. Yeah, so like we're all very old friends with Grant. So like we've been pretty keeping in pretty good touch there. But I'm sure and Sasha they I'm sure they haven't seen the latest. Okay, cool. Yeah.
-Remote: totally set that time up. Um I don't know. I don't really have anything else for you necessarily and I don't want to waste your time. I didn't even realize. So like. No, all good, all good. This is good. I you can tell I'm somewhat passionate about this topic. I just like that I'm I'm going to I mean
-Microphone: totally set that time up. Um I don't know. I don't really have anything else for you necessarily and I don't want to waste your time. I didn't even realize. So like. No, all good, all good. This is good. I I you can tell I'm somewhat passionate about this topic. I just like that I'm I'm going to I'm
-Remote: fall down more on the kind of technical side than the product side. That's I totally get it. totally get it. Okay, I'll set some more time up um either later at the end of this week or next week and we can kind of run through all this and then we can work together on like, hey, do you need to add
-Microphone: pull down more on the kind of technical side than the product side. That's I totally get it. totally get it. Okay, I'll set some more time up um either later at the end of this week or next week and we can kind of run through all this and then we can work together on like, hey, do you need to add
-Remote: something to a road map, that kind of stuff, what do we need to build out? Brilliant. Okay. Cool man. All right. Thank you so much, man. Have a great rest of your day, okay? Thanks very much. See you soon.
-Microphone: something to a road map, that kind of stuff, what do we need to build out? Brilliant. Okay. All right. Thank you so much, man. Have a great rest of your day, okay? Thanks very much. See you soon.
+AGENT STUDIO DISCOVERY CALL - CLEANED TRANSCRIPT
+Recording start: 14:31
+ 
+Speakers
+  PO = Product Owner, Agent Studio / Agent Builder (CDAO)
+  QL = Quant Team Lead (Markets)
+ 
+Cleanup notes
+  - The two audio channels (Remote and Microphone) recorded the same speech twice. They are merged here into one version.
+  - Filler words, false starts and repeated words are removed. The meaning is unchanged.
+  - Speech-to-text errors are fixed: "self system", "cell system" and "sales system" -> sales assistant; "smart decay", "SmarK" and "smartest" -> Smart SDK; "emails" and "eBal" -> evals; "Tundra" -> Chandra; "Asian training round" -> agent training ground; "tax support" -> tech support; "cloud" -> Claude.
+  - [brackets] mark editorial notes or words that were inaudible.
+ 
+------------------------------------------------------------
+ 
+[Call joins in progress]
+ 
+PO: Nice, that's fun. It's always nice when you find a new thing. So, do you know why you're—
+ 
+[PO's connection drops. Brief side conversation in the room while he reconnects.]
+ 
+PO: There we go, I'm back. It's been a really weird day. I have to report this. So, do you know why you're here today, besides the invite? I missed a minute when I dropped.
+ 
+QL: I don't, no.
+ 
+PO: No worries. I'm the new product owner for Agent Studio, also called Agent Builder, in CDAO. Bitten [sp?] gave us a list of people who might use Agent Builder or any of our services. Do you know Bitten?
+ 
+QL: I know Bitten from his previous role.
+ 
+PO: Oh, cool. Agent Studio started out as a canvas builder, where you drag and drop things. We've made some upgrades to how it works today. It's more agentic now, let's put it that way. Today we're gathering input to firm up next year's roadmap and decide where to take Agent Studio. I'd like your view on a few things: what you're doing with agents, what's on your mind, how you monitor your agents, what's going well, and where you're stuck or worried. Then we take that back, make adjustments and keep the roadmap aligned with customers.
+ 
+QL: I'm always happy to chat. The thing is, my team has been working very closely with Chandra. Have you met Chandra?
+ 
+QL: I'm trying to find his surname, it's really long.
+ 
+PO: That's fine, you can send it to me afterwards.
+ 
+QL: So my team hasn't used Agent Studio or Agent Builder at all. We're the quant team. We've been building agents and deploying them in Chandra's sales assistant. Chandra works very closely with the Fusion team, and we use Smart SDK, for example. But we haven't needed Agent Builder or Agent Studio, because Chandra handles a lot of that side of things. Chandra is in our technology org, in sales technology within Markets.
+ 
+PO: Oh, he's in Markets. So Chandra is the person I should talk to.
+ 
+QL: I think so. He'll be able to tell you a lot more. I can give you my high-level thoughts, but I don't think I'll be very helpful.
+ 
+PO: Since I've got you, can we spend ten minutes on your high-level thoughts? Then I'll follow up with Chandra.
+ 
+QL: Sure. Again, I haven't used Agent Builder or Agent Studio, so I can't say much about those.
+ 
+PO: This is about the whole ecosystem. What are you doing with agents today, and what are your use cases?
+ 
+QL: In 2026 we've focused on data-analytics Q&A agents. They live in the sales assistant that Chandra built. My team builds, tests and deploys agents inside Chandra's sales assistant framework. He uses Smart SDK as the orchestrator and harness.
+ 
+PO: Okay, cool. That's all behind Agent Builder anyway, because Agent Builder is built on Smart SDK. You can do all of that in Agent Builder, and for anything extra you go to Smart SDK. How many agents are we talking about?
+ 
+QL: About 40 right now.
+ 
+PO: Forty, okay. Are they all in production and running now?
+ 
+QL: Yes.
+ 
+PO: I'm guessing you'll have a lot more, if you're already at 40?
+ 
+QL: Exactly. In [2027?] we'll consolidate some of them, and I expect the ecosystem to change. But we've only onboarded about 20 to 30 percent of what we want. 2026 was mostly about Q&A: MCP servers, skills and other things that let the sales assistant answer our salespeople's questions. That's the first step. People call what we've built so far "Type A" agents. In 2027 we'll keep growing the Type A agents, but we're moving quickly toward "Type B" agents, which take actions and automate workflows.
+ 
+PO: That's the real magic.
+ 
+QL: Exactly. That's where we see the real value.
+ 
+PO: You're running this whole program. How can you tell it's going well? How do you check that the agents are working and doing what you expect?
+ 
+QL: There's the usual tech support side: is it up, and so on. For the agents themselves, Chandra built a feature inside the sales assistant that works a bit like Agent Studio. It's an agent training ground. I want my team to have a proper development life cycle for agents. They should write a set of evals before they start building. They should rerun those evals every time they change or improve the agent. And there should be a score threshold an agent has to pass before it goes to production.
+ 
+Once agents are in production, we only have the generic metrics that Smart SDK provides. That's one place where we're falling short. We don't have good ongoing performance monitoring. What we have is generic monitoring, basically an LLM judge. I'm sure we could do much more. Salespeople give thumbs up or thumbs down and sometimes reply to an agent's answer with feedback. But we could do a much better job of ongoing monitoring.
+ 
+PO: Do you watch this in real time? Do you have a dashboard or report that shows what's happening?
+ 
+QL: I'm not on the product team. You should also talk to Sasha. Have you talked to Sasha?
+ 
+PO: I haven't talked to anyone yet. You're the first person in your group I've spoken to, so please send me any names.
+ 
+QL: Sasha is the product lead on the sales assistant. [The tech lead was also named here; it may be a different person.] Sasha keeps a close eye on the thumbs-down feedback and on the generic metrics from Smart SDK. But all of us are wary of those generic metrics. Sometimes the judge rates an answer as good because it's grammatically correct and sounds plausible. We're on the trading floor, dealing with very technical subjects, in some cases complex derivatives. An answer can sound completely plausible and be total nonsense.
+ 
+PO: Got it, that makes sense. So you're using Smart SDK. I don't expect your people would ever build agents in Agent Builder itself. You'd always go through Smart SDK.
+ 
+QL: Correct. But when we build agents, we use a GUI inside the sales assistant that Chandra provided. I don't think what Chandra built is the final answer. If there were a firm-wide solution, Chandra could stop building his own, and that would definitely help.
+ 
+PO: That's what we're here for. We provide the firm-wide infrastructure for building agents. Just before Thanksgiving, around the start of the month, we released a hosting feature. You can now get a URL for your agent's API and test it. For now it's temporary hosting, and later you'll be able to get a permanent URL from us. It's meant for business people, "business-plus" people, and anyone who doesn't have a dev team or doesn't want to spend their time on this. We provide it firm-wide, and you connect to it through the SDK.
+ 
+QL: So how would the development process work? Right now we have a federated model. My team builds, and we're moving toward my team building and publishing plugins, but we're not there yet. We're building MCPs, skills and so on. If my team built those and Chandra needed to import them into the sales assistant, how would your process work?
+ 
+PO: We have directories for MCPs, skills, tools and plugins. You build your tools, skills or MCPs and register them in the directory. Then you can pull a catalog of everything in the directory through Smart SDK.
+ 
+QL: Oh, I see. Chandra already does that. His UI has the training ground and the onboarding flow. We don't have to publish our [plugins] there yet, but soon we will. We can import MCPs and skills. We can't import a whole plugin yet, but I know he's working on that over the next few weeks.
+ 
+PO: Okay, so it's the same pattern.
+ 
+QL: The other issue is that the development life cycle is clunky right now. Say someone on my team builds a plugin and publishes it to the marketplace. Sasha imports it and runs the evals. If the scores are bad, Sasha comes back to my team and asks for changes. They make the changes and republish. He imports the new version and runs the evals again. It's a very clunky process.
+ 
+Ideally, the developer of an agent or plugin would define its evals. Chandra's tool can do this today, but it breaks when you import a plugin. While building the plugin, you should be able to define the evals and keep running them until the plugin is good enough. Then you publish it, Chandra imports it, and he doesn't have to deal with the eval step, because the evals come with the plugin. It's like normal software: the developer writes the unit tests. Chandra, or Sasha, then owns integration testing in the sales assistant, which is how it works today.
+ 
+Integration testing matters because of a problem we're worried about. Someone adds a new plugin to the sales assistant and that agent performs really well. But its routing instructions start stealing questions from agents that are already in the sales assistant. Do you see what I mean? The extreme case would be—
+ 
+[PO's connection drops again]
+ 
+PO: Sorry about that, I had to run.
+ 
+QL: No worries. Your connection is really struggling today.
+ 
+PO: It is. I'm going to report it right after this. I lost my train of thought. Where were we?
+ 
+QL: The development life cycle. I was saying it's clunky. We don't do this yet, but we will soon. My team writes a plugin and publishes it to the marketplace. Chandra imports it. If it's no good, he comes back to us, we change it and put it back on the marketplace, he imports it again, and so on. The problem is that the plugin doesn't come with its own evals. Nobody evaluates it before it's published to the marketplace.
+ 
+Right now the evals run inside the sales assistant, in the onboarding flow. That's fine for now, because we just need to get things done. But if we're going to build and publish plugins, we need a studio for developing them. In that studio, the developer writes the evals for their plugin or agent. While building, they run those evals, check the leaderboard, and keep improving the plugin until it passes. Then they publish it to the marketplace. Chandra, or the sales assistant team, then doesn't need to build those evals. They can check the scores before importing a plugin, but they don't have to worry about the build step.
+ 
+There's still a lot of integration testing when we bring an agent into the sales assistant, because it's a multi-agent system. We said 40 agents earlier. I think it's actually more like 60 now. The second phase of onboarding in the sales assistant is integration testing. First you pass the evals, which shows your agent gives the right answers. The next question is whether the sales assistant sends my question to the right agent. Does my agent get the question, or does someone else's? I suspect that routing test still has to live inside the sales assistant, because it depends on the application that imports the plugin.
+ 
+PO: Yes, absolutely, that makes sense.
+ 
+QL: Chandra built both of those steps into the sales assistant. But the first one, plugin development, looks like a real opportunity to federate, because the current process is so clunky.
+ 
+PO: To add to that, though it doesn't fully solve the problem: our plugin directory lets other teams contribute back. If one team registers a plugin and another team uses it, the second team can contribute to that same plugin, as long as both are tagged correctly in the directory.
+ 
+QL: Okay. But for now that's a slightly backwards way of doing it. We publish the plugin, import it into the sales assistant and run all the evals there. Once it's really good, you're saying we can publish it back to the marketplace so both versions match.
+ 
+PO: I agree with you, but it's an improvement.
+ 
+QL: It's definitely a big improvement. But in the target state, plugin or agent development shouldn't depend on who uses the result. I deliver an agent or plugin with the evals I set and my scores. I can hand that out as an atomic unit of intelligence. People can use it and see my scores, and I don't have to worry much about who uses it downstream.
+ 
+PO: I totally get it. Do you have a big development team working on this?
+ 
+QL: Close to 20 people. Most of them have built an agent at some point, but it isn't their full-time job. I don't know how many people Chandra has, probably not many, for building the orchestrator, the UI and all that.
+ 
+PO: Here's what I'm wondering. In CDAO we have the whole AI Studio set of tools: building, testing, evals and so on. Would you want to move over and use our tooling?
+ 
+QL: We need to do some analysis first. We'd compare what the sales assistant has today with what you have, side by side. If yours is good enough, we can just [move over]. If not, you'll have the start of a roadmap.
+ 
+PO: And that's the only factor? You're not committed to using the sales assistant for development?
+ 
+QL: No. We obviously want our end users on the sales assistant, because that's the product we've built. But for how my team develops agents, we just want the best tooling.
+ 
+PO: Totally fair, love it. One more FYI: in Q1 we're starting work on a control tower, which I think matters to you.
+ 
+QL: What does that mean?
+ 
+PO: Picture a control tower at an airport, with huge numbers of planes landing and taking off. It's the same idea for agents. What's running today? When does it run, and what's scheduled? The goal is to see everything happening in your book of work or line of business, so you can follow the day-to-day. Agents can't just run without anyone watching.
+ 
+QL: Let me be precise. Is this for agents already in production? So I'd see in real time all the questions coming in, how the agents answer and how users react to the answers? This is post-deployment, not pre-deployment?
+ 
+PO: Yes, it's post-deployment.
+ 
+QL: The team has built some of that themselves using Smart SDK's telemetry features. There's definitely UI that's been built that could easily be federated.
+ 
+PO: The idea is that if you use Smart SDK, you register through Smart SDK. Then you open Agent Builder and all your agents are there. You see which ones are running, when and where, and you get visuals of what's happening.
+ 
+QL: Good stuff, very cool. I think that's where things are heading: fleets of agents running around, and everyone needs to know what they're doing. And I know one reason Smart SDK was made mandatory is that the firm needs telemetry and visibility into what all its agents are doing.
+ 
+PO: That makes total sense.
+ 
+QL: Again, I'm not the product owner. I run the quant team. I should probably look at the stats more, but Sasha, the product owner, is the one who really tracks them. My team are the technical people who build the agents.
+ 
+PO: Okay, no worries. So you don't really watch how they run day to day?
+ 
+QL: Only because the sales assistant is one of about 40 projects on my team, and Sasha is its full-time product owner.
+ 
+PO: Got it. My last topic is Studio itself. We're redesigning Studio, and something will come out this week or next, once the change freeze lifts. The build step is now based on intent. Instead of filling out a form, you type in your goal: what you're trying to do and what the end result should be.
+ 
+For example, say I'm building a weekly highlights email for all our stakeholders. There's a box where I type that in, and it keeps prompting me underneath: what does success look like, what does good look like, what should this never do? As you answer, it fills in what you need to build the agent: a name, a description and a suitable model. On the next step it might say, "You mentioned Jira and Confluence. Do you want this MCP server for Jira and Confluence?" Or, "You mentioned highlights. We found a highlights-builder skill in the skills directory. Is this the right one?" It recommends things as you go, like a wizard. It takes you from nothing to a template you can start from, which is really useful.
+ 
+After that, you can open the canvas view we have today, which honestly isn't very useful right now. You can also export everything and continue in Smart SDK.
+ 
+QL: Cool, so it's a kind of template builder.
+ 
+PO: Almost, yes.
+ 
+QL: I'd have to see it. It sounds great for a non-technical person who wants to build something. My team are very technical, and we need all the detailed evals and so on. I could be wrong, but it sounds aimed at a non-technical audience.
+ 
+PO: It's a mix. I'd call the audience "business-plus", people like me. I'm in VS Code and Claude all day, and I'd still use this, because it instantly tells me which MCPs I need. And I don't have a dev team behind me, so I can get a URL to try out and test the agent. So don't dismiss it. A product person can now do things that used to need a very technical person.
+ 
+QL: That makes a lot of sense. I'm sure Sasha would be very keen on this. We'll see. Everyone says this space is moving very fast. Right now we have a few different patterns for developing agents. My team is leading the way because we're all technical and deep in the details. Over time I'm sure that will shift. There's no reason Sasha couldn't use your tool to build many of the agents we're onboarding now. It's not for my team, but I think Sasha would love it.
+ 
+PO: Cool. Anything else you can tell me? Anything you'll need next year? Is there a gap that, if we closed it, would bring you over to our tooling?
+ 
+QL: Honestly, come and show us, and we can compare side by side. Set up some time with me, Chandra and maybe Sasha, and we'll go through it. Someone from the Fusion team is working with Chandra right now. I believe we're giving the Fusion team a lot of feedback, mostly about Smart SDK. The two teams are well connected. We're all old friends with Grant McKenzie. Do you know Grant?
+ 
+PO: Yes, Grant.
+ 
+QL: We're all old friends with Grant, so we've kept in good touch. But I'm sure Chandra and Sasha haven't seen your latest work.
+ 
+PO: Okay, cool. I'll set up that time. I don't have anything else, and I don't want to waste your time.
+ 
+QL: No, it was all good. You can tell I'm fairly passionate about this. I just lean more to the technical side than the product side.
+ 
+PO: I totally get it. I'll set up more time at the end of this week or next week. We'll go through all of this and work out together whether anything needs to go on the roadmap and what we need to build.
+ 
+QL: Brilliant.
+ 
+PO: Thanks so much. Have a great rest of your day.
+ 
+QL: Thanks very much. See you soon.
+ 
+------------------------------------------------------------
+Items to verify
+  1. "Bitten": the spelling of this name is a guess.
+  2. "In [2027?] we'll consolidate some": the recording says "in Venice" or "in tennis". "2027" is a likely reading but needs checking.
+  3. Sasha: called both "tech lead" and "product lead". These may be two different people.
+  4. Chandra's surname: QL said he would send it after the call.
