@@ -1,0 +1,199 @@
+AGENT STUDIO DISCOVERY CALL - DATA & ANALYTICS (AGENTIC ANALYST) - CLEANED TRANSCRIPT
+Recording start: 13:01
+ 
+Speakers
+  DARREN  = Product Owner, Agent Studio (CDAO)
+  ANDRÉS  = CDAO
+  JEREMY  = Data & Analytics (D&A) Product; built the "Agentic Analyst" plugin
+ 
+Cleanup notes
+  - The two audio channels (Remote and Microphone) are merged into one transcript. Filler words, false starts and repeated words are removed. The meaning is unchanged.
+  - Speech-to-text errors are fixed: "Marzoka" and "Lamarko" -> La Marzocco; "Gaya" -> Gaggia; "PDI" -> PID; "Bravely" and "Bravo" -> Breville; "BS code" -> VS Code; "sequel" -> SQL; "DNA" -> D&A; "OM suite" -> LLM Suite; "MCB" -> MCP; "Oo authentification" -> OAuth authentication; "Five Manhattan" -> 5 Manhattan West [assumed].
+  - Near the end, Jeremy's channel drops out while Andrés is asking his questions, so Jeremy's answers there are missing.
+  - [brackets] mark editorial notes or words that were inaudible.
+ 
+============================================================
+PRE-CALL: ESPRESSO CHAT
+============================================================
+ 
+JEREMY: An espresso machine? I love high-end espresso machines.
+ 
+DARREN: See, I knew it. Look at that. We were literally just talking about the La Marzocco.
+ 
+JEREMY: In America, people don't really understand what a high-end espresso machine needs to do. Integrated grinders miss the mark on burrs. The new Breville models use the Baratza ESP burrs, but the older ones had a hacky set of burrs that were only half good. So a lot of people bought the Baratza ESP grinder and paired it with the Bambino Plus. Honestly, people who really care about espresso don't keep beans in the hopper anyway.
+ 
+ANDRÉS: Because they go stale. You get a dedicated grinder.
+ 
+JEREMY: Right, the hopper stays empty. Single dosing is where it's at. Another thing: the La Marzocco is great, but going back to the American mindset, you really want a machine that turns on with a timer. People in America don't care about an artistic workflow. I want to wake up at 7:00 a.m. with the water hot and ready to go. That should be table stakes.
+ 
+ANDRÉS: The one I've been looking at is from an Italian brand, Gaggia. They make a PID kit you can install in the machine. You get a timer, and you can measure and change the pressure and temperature. You can completely modify it. The machine plus the PID kit comes to about $600.
+ 
+JEREMY: The Classic Pro. That's a good one.
+ 
+ANDRÉS: Yes, the Classic Pro. I'd also need a separate grinder. To your point earlier, Darren, it takes about the same space as the Breville, maybe a little more.
+ 
+DARREN: I need to turn my screen now. And now we can talk about agents. No judging here, guys. But seriously, we really were discussing this. Andrés is shopping for a coffee machine, so send him your recommendations.
+ 
+============================================================
+DISCOVERY CALL
+============================================================
+ 
+DARREN: So, Jeremy, do you have any context on why you're here?
+ 
+JEREMY: I don't have any context, no.
+ 
+DARREN: Perfect, I love this. I'm Darren, and Andrés is here too. I'm the new product owner for Agent Studio. Right now we're talking to everyone we can, across groups and levels. First, we want to know what you're doing with agents in your space: your strategy, your roadmap, where you're heading. And what you're using today, whether that's the SDK, Agent Studio or something else. I'd also like to cover what Agent Studio is, where the gaps are, and what you might be interested in using. Have you looked at Agent Studio before?
+ 
+JEREMY: Not in any real detail, to be honest.
+ 
+DARREN: Then let's back up a bit. I'd like to check you're the right person to talk to. I got your name from a list, and if there are other people I should talk to, I'm happy to reach out to them too.
+ 
+JEREMY: No, I'm happy to talk. Here's my background. I built a tool, which we're now calling a plugin, called Agentic Analyst. We built it on GitHub Copilot.
+ 
+I'm in Data & Analytics, and I used to be an analyst. At the time we were under a lot of pressure: tons of deadlines and tons of analytical requests. So I spent a couple of months going through every piece of software I used to complete a request from start to finish, and asked how to connect an agent to each one. For Outlook we used the COM library in Python. For Snowflake we worked out authentication and used Snowpark. I went down the whole list, including PowerPoint. That was around February this year.
+ 
+After a couple of months, the plugin, just running through GitHub Copilot in VS Code, could connect end to end to all the software I needed. We used a local SQLite database to cache metadata about Snowflake tables. Then we were up and running. It could work through analytics requests from start to finish.
+ 
+That made waves, and we rolled it out across Data & Analytics. About a thousand people were using it, and I was really happy about that. But with that came a lot of scrutiny. We spent months refining and hardening it. We built guardrails: prompt-injection protection, sanitized SQL inputs, and hard regular-expression rules to prevent exposure of sensitive data. The controls never stop. They just kept asking for more.
+ 
+Then it made its way up to Gill. Of course Gill asked, "What is this? What did you do?" He then pushed Data & Analytics to use other supported tools instead. Right or wrong, I disagree with some of his reasoning. So now we're looking at other agentic tools: Cowork, Snowflake, Dev Space, "Chorus" [possibly Cortex] and LLM Suite, or some combination of them. But whenever you cut off a capability, you create a person whose job is to copy and paste between different harnesses. That's where we are now.
+ 
+I've been trying to rebuild some pieces of Agentic Analyst. I should say it's focused on personal productivity. My sense is that Agent Studio is meant more as a platform for agentic applications than for personal workflows.
+ 
+DARREN: It can be both.
+ 
+JEREMY: Maybe. Anyway, that's my background.
+ 
+DARREN: Is Agentic Analyst in production right now?
+ 
+JEREMY: No, it was never really in production. We published it as a plugin in a skills registry, the CCB skills repo that Vadim and his team set up, and distributed it from there. Anyone could grab it and use it, but it doesn't run server-side. It's all local: your own GitHub Copilot agent running in your VDI.
+ 
+DARREN: And you're all mostly using Copilot?
+ 
+JEREMY: Yes, tons of Copilot usage.
+ 
+DARREN: Are you in Dev Space at all?
+ 
+JEREMY: We have Dev Space. Everyone in D&A has it. It's the software engineering container, but it isn't connected to our data, so it's not very useful for a lot of profiles. It's the copy-paste pattern again. I go into the Snowflake UI in a browser, query my data and get results. I copy those into Dev Space and ask the agent to do something with them. Then I copy its output somewhere else, maybe into LLM Suite or Chorus to make a PowerPoint from the insight Dev Space found in the data I pasted in. What are we doing here?
+ 
+DARREN: Navigating all that craziness. I know. Have you looked at Agent Studio at all?
+ 
+JEREMY: Only very briefly, at a very high level.
+ 
+DARREN: Are you using Smart SDK or anything like that?
+ 
+JEREMY: Yes, we used the Smart SDK package. I started treating the connections we were using as MCP servers. We used Smart SDK to build MCP servers that run locally in VS Code and connect to the software. For Outlook, for example, we built an MCP server with the SDK that connects to your personal Outlook. That way we were exposing specific tools to the agent, instead of asking it to write and run arbitrary Python to get things done. It just felt more secure.
+ 
+DARREN: I'm asking questions as they come to me. We have a directory of MCPs, skills, plugins and so on, and it already has some MCP servers. Why did you go a different route instead of using the ones we've already established?
+ 
+JEREMY: None of that existed when I built Agentic Analyst. We built ours first, and then we were told to swap things out as official ones arrived. I will say that for the skills and MCPs in the directory, it isn't always clear to me what's officially usable. There seems to be a firm-wide check mark and a separate CCB check mark, so it's not always clear what we can use where, and how. Maybe I'm reading it wrong, but I've seen what feel like conflicting opinions on that.
+ 
+DARREN: So you mean from the CCB perspective. We do have MCP connectors for Outlook in there, for example. So something is approved at the firm-wide level, but is it also approved in your smaller group? That's what you're saying?
+ 
+JEREMY: Yes.
+ 
+DARREN: Okay. So it never went to production, but you had about a thousand people using Agentic Analyst. What about monitoring and observability? How do you know it's doing what it should? Is it just one agent?
+ 
+JEREMY: Everyone with GitHub Copilot already has an agent. What we built was a plugin: a set of instructions, skills, tools, MCPs and so on for that agent to use. I always avoid saying we built an agent. We just gave something everyone already has the ability to be super productive.
+ 
+I always wanted something running in production so we could build all kinds of things on top of it. I wanted to intercept the model calls. I wanted to build in stop signs for dangerous patterns, and even upskilling. For example, if someone is going down a path that isn't useful for an analysis, it could say, "There's a skill for reading campaign data, and it looks like you're reading campaign data." We wanted all of that, and we were heading down those roads. From my personal standpoint, it was a race to connect with the right people and work out how to build it before we were told to use other tools instead of building our own.
+ 
+DARREN: Got it. Now that you're rebuilding it, are you looking at our tooling as part of that? What can we do to help? I can walk you through all of it. I just want us all on the same page.
+ 
+JEREMY: There's a lot happening. For personal productivity, we're looking at a couple of big avenues. One is working with our Snowflake product team. I'm now in D&A Product because of this agent I built. There I go again, I didn't build an agent. Anyway, we're working with the Snowflake product team to see if we can recreate a lot of what we were doing in Snowflake's agent tool [transcribed as "Snowflake co-work"]. Are you familiar with it?
+ 
+DARREN: Is that like the Genie thing?
+ 
+JEREMY: Yes, it's Snowflake's version of Genie, only a bit better. It can write and run arbitrary code, and it has a Linux-style sandbox. That's super useful. But we're running into roadblocks. I hear something new every week, but one of them is OAuth authentication from one vendor's product to another's, which seems to be a sticking point. If we want my Snowflake agent to connect to our version of DataHub to get metadata on a table, that's somehow a problem. So we're back where we started, with a fragmented set of agentic interactions.
+ 
+When I think about where Agent Studio fits, it's in building a centralized orchestrator that connects to the tools I actually use, so I can get more end-to-end work done.
+ 
+DARREN: Absolutely. We also offer a lot of the back-end infrastructure, like agent hosting, so you don't have to figure it out yourself. In Q1 we're building a control tower, so you can see how your agents are doing. If you have a fleet of them, you'll see what's running where and when they're scheduled. And that's on top of firm-wide memory, knowledge bases and so on.
+ 
+JEREMY: How much can we customize the harness? Can I write the code that defines the harness myself? Is Agent Studio drag-and-drop, or is it code?
+ 
+DARREN: It's a mix. There's a UI. You can go to Agent Builder and try it today. That UI changes a little on Friday to a more intent-based flow, where you just type what you want to do. For example: "I'm building a weekly highlights builder from Jira and Confluence that summarizes everything for me." Then it recommends the MCPs, tools and skills to add for the connections. So that's an easy way to build. You can also build with the SDK, and there's a CLI. The CLI was just released in beta, and we're improving it into next year. You'll be able to use both.
+ 
+The idea is that using Agent Studio puts you on the governance track from the start. A lot of the time developers build something and then find out they did something totally off, and governance says, "No, you can't do that." Agent Studio comes with defaults, so you don't have to worry about a lot of that.
+ 
+JEREMY: Do you have a Snowflake MCP server?
+ 
+DARREN: I think we do, but I'll double-check. It's one of the top asks from CCB for sure.
+ 
+JEREMY: Wait a second. So I could build an agent in production that connects to my personal email and my personal Snowflake access?
+ 
+DARREN: Let me double-check the Snowflake server, but yes, you should be able to. I'm in the MCP directory now, looking at Snowflake.
+ 
+JEREMY: There are about 20 of them.
+ 
+DARREN: Click the "verified" filter. That's probably what you want. I know it's weird. It should be on all the time. The others are MCPs that people at the firm built themselves. Verified means we've reviewed it and it's the official one you should use.
+ 
+JEREMY: Where's the verified button?
+ 
+DARREN: Try clicking on Tools. Or maybe set the environment to Production. Honestly, I can't find the button right now, and I was looking at it this morning. You do have a couple in there. We can also get on a call and go through them, if you want.
+ 
+JEREMY: And you have an Outlook one?
+ 
+DARREN: Hold on. There's no Outlook... no, there is an Outlook one, in development. It's on the roadmap. Let me get back to you on it. We're borrowing it from the LLM Suite team. LLM Suite is built on Smart SDK, our stuff, anyway. And that team just moved into ours.
+ 
+JEREMY: Oh, really?
+ 
+DARREN: Yes. Jeremy, I feel like I know you. Are you on the 16th floor at 5 Manhattan West?
+ 
+JEREMY: Yes.
+ 
+DARREN: Do you have brown leather shoes?
+ 
+JEREMY: Yes, I do.
+ 
+DARREN: Wow. And you had a little USB fan? I sat at that desk for a long time. You look out by the beehives?
+ 
+JEREMY: Yes, by the beehives.
+ 
+DARREN: No kidding, we're neighbors. Anyway, side note. We have to talk more. This is great, and I have a ton of questions. Next time I'm over there, we'll talk more. Besides that, where are you stuck? What's your biggest hurdle today? Is there something that, if it existed, would really move you forward?
+ 
+[Jeremy's answer was not recorded]
+ 
+ANDRÉS: I have a question. You mentioned you haven't gone deep into Agent Studio or the SDK. Is there a reason that's stopping you from looking? There's a lot in there. One issue I'm seeing is that people know about the new Studio, they know about the SDK, they know about [unclear, transcribed as "RT"], but they say, "I just haven't gone in, I haven't tried it." And the team keeps adding things. So my question is how we can make teams and roles like yours more interested, and give you easier access to what we launch and develop.
+ 
+[Jeremy's answer was not recorded]
+ 
+ANDRÉS: Remember that agentic development has a no-code version and a deep technical version. Say we build an MCP that connects to LLM Suite. Would it help if, when you're thinking "I want to do this", documentation reached you directly, saying, "Yes, you can do it with the Agent SDK or Smart SDK, and here's how"? Would that be an option? I know I'm leading the witness, but I'm trying to understand how we can make our tools easier for you to discover.
+ 
+[Jeremy's answer was not recorded]
+ 
+ANDRÉS: Man, it's going to be a massive headache.
+ 
+[Goodbyes; partly inaudible]
+ 
+============================================================
+DEBRIEF (ANDRÉS AND DARREN, AFTER THE CALL)
+[Only Andrés's side was recorded.]
+============================================================
+ 
+ANDRÉS: Are we good? That was a good one. We got some really cool stuff.
+ 
+ANDRÉS: Cool. Let me work through the transcripts, and I'll send you my updates.
+ 
+ANDRÉS: Bye, man. See you.
+ 
+------------------------------------------------------------
+Items to verify
+  1. Jeremy's answers to Darren's "biggest hurdle" question and to Andrés's discoverability questions were not recorded. These may be the most useful parts of the call to recover.
+  2. Tool names that are unclear in the audio:
+     - "Chorus": possibly Cortex.
+     - "Snowflake co-work": the Snowflake agent product Jeremy described as "Snowflake's version of Genie".
+     - "RT": unclear.
+  3. "CCB": the audio says CCP, CCV and CCB. I've used CCB, assumed to mean Jeremy's line of business.
+  4. The spellings of "Gill" and "Vadim" are guesses.
+  5. In the pre-call chat, the espresso lines are attributed to Jeremy based on context.
+
+Enhanced notes:
+* **Discoverability is an issue:** People know about the new studio and SDK, but they are not using it because they haven't tried it yet, despite the team consistently adding features.
+
+* **Clarifying Usability:** The discussion touched upon building custom tooling to intercept model calls and implement stop signs for dangerous patterns or upskilling paths within the system.
+
+* **Connectivity and Authentication B2B, A2A:** The current sticking point is authentication between vendor products, such as connecting a snowflake agent to data hub for metadata, which results in fragmented agentic interactions; Agent Studio aims to serve as a centralized orchestrator to resolve these connection issues.
+
+* **Job Descriptions:** The discussion touched upon rebuilding pieces from agentic analyst, which is focused on personal productivity, while Agent Studio is intended as a platform for agentic applications, though it can potentially be both.
+ 
