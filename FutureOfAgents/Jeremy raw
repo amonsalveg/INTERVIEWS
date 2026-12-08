@@ -1,0 +1,149 @@
+Transcript 13:01
+Microphone: There there you go.
+Remote: espresso machine. I love high-end espresso machines. See, I knew it. Look at that. We were just literally talking about the Marzoka and the. take. Um, so
+Remote: in America, the demands for high-end espresso machines are not well understood. Um, integrated uh, grinders missed the mark on burs.
+Remote: and
+Remote: And Breville, although they just I think they just bought um
+Remote: In the in the new Bravo they're using the Baratza ESP.
+Microphone: Yeah, yeah.
+Remote: But in the in the old versions it was just like a hacky junky set of birds that are just like half good and so you'd be better off. So a lot of people bought the ESP and then bought the Bambino Plus.
+Remote: But it's like
+Remote: Honestly, people that really care about espresso like aren't keeping their beans in the hopper anyway.
+Microphone: Because they go stale, you get a dedicated, yeah.
+Microphone: and
+Microphone: Yeah.
+Remote: Right. Right. It's empty. Right. And so dosing is kind of where it's at. Um, also another thing I'll just just to throw it out there. The the Lamarko is great.
+Remote: But going back to the whole like American mindset, like
+Remote: you really ought to have a thing that
+Remote: sort of like turns on on a timer. Just like, people in America don't they we don't care about like some artistic workflow. If like, I want this thing on a timer, right? I want to wake up, it's 7:00 a.m., my water's hot and ready to go.
+Remote: like that that should just be table safe.
+Microphone: So the the the one the one that I've been checking, it's it's an Italian brand called Gaya.
+Remote: Yeah.
+Microphone: and they built a PDI that you can install into the machine and you can do the timer, you can measure, you can change the pressure, you can change the temperature, you can like completely modify it. So the machine and the and the the PDI you can buy in
+Microphone: almost like 600 bucks, which is the same.
+Remote: the classic Pro.
+Remote: That's fine.
+Microphone: Yeah, the classic Pro. and I will need to get a um a side um uh grinder which I I'm not a both. but in terms in terms of size to your point before Darren, you take about the same space that maybe a little bit
+Microphone: more than you're bravely taken.
+Microphone: No.
+Microphone: Yes, let's go. Let's go.
+Remote: I need to turn my screen now, so you guys don't know. And now we can talk about agents. There's no judging here guys. No, no, no, but seriously, uh, in all, in all fun, yeah, that's we were literally discussing that. Andres is looking for a coffee machine.
+Microphone: Okay.
+Remote: So, but anyway, send them your Rex. So, um, Jeremy, you know why you're here at all? any context has been do you know?
+Remote: I I I don't have any contacts now. Okay, perfect. I love this. Okay, cool. So, I'm Darren, we have Andres down here. I'm new to Agent Studio. I'm the new product owner for Agent Studio. Okay. Okay. What we are doing right now is we are going
+Remote: around and we are talking to anybody we can, all the groups, uh different levels of people to figure out, hey guys, um first off, what are you doing in your space with agents? What is your kind of strategy? what's your road map? where are you going? kind of stuff like that
+Remote: that around the agent world, right? Um, and what are you doing today? So like if you're using the SDK or if you're using Agent Studio, things like that, right? Um, and then we also um, I want to talk about a little bit about like, you know, what Agent Studio is and then
+Remote: like where are some of the gaps, um some of the stuff that you might be interested in even using. I don't I don't even know if you've looked at Agent Studio before um or Not in any real detail to be honest with you. Yeah, so like maybe we back up a little bit and I just kind of want to understand even if you're the
+Remote: right person to talk to. I got you on a list and if you have other people I can talk to, I could absolutely reach out to them as well. No, I'm happy to talk. Um, I'll give my little speel. So uh, I developed a tool uh really, I mean,
+Remote: we're we're calling in a plug-in now. Uh it's called a agentic analyst.
+Remote: Uh so we used um we just used GitHub co-pilot essentially.
+Remote: And what I did is uh so I'm in I'm in data and analytics uh and I used to be an analyst. um and we just had a lot of pressures at the time with uh tons of deadlines, tons of like analytical asks. And
+Remote: I just uh took a couple of months and spun through every piece of software that I used to complete asks on an end to end basis and just said, you know, how do I connect an agent to it? So like Outlook we use the uh the com
+Remote: library in Python, uh, snowflake, we used uh, uh, you know, uh we figured out how to authenticate, uh, we figured out how to use snowpark. Uh, we used um, uh,
+Remote: to
+Remote: uh, you know, I mean we went we went I just kind of went down the list like PowerPoint, all these things. This was in like February of this year. Okay. And after a couple months I'd gotten to the point where I was like, okay, this
+Remote: Um this plugin through just you know, GitHub co-pilot running in BS code was able to sort of like end to end connect to all the software that I needed to connect to and then just with the sort of we we used like a local sequel
+Remote: light database to sort of like like essentially just cache metadata associated with snowflake tables and then um, yeah, then we were up and running. It was it was able to just cram through uh analytics requests like end to end. Um, and that made it about
+Remote: waves and uh we got it out to everyone in uh data and analytics. We had uh like a thousand people using it. Um, and I felt super happy about that. Uh and and with that came a bunch of scrutiny and so we
+Remote: spent, you know, months uh refining it and hardening it uh building in guard rails, um prompt injection, uh, you know, sanitized inputs for sequel, um sort of like hard guard rails uh with regular expressions to prevent
+Remote: and uh uh exposure sensitive data and uh I mean, controls never stop. so they they just kept asking for more everything we build is just for more. Um and then uh that made its way up to uh Gill. Okay.
+Remote: Um and then Gill's like, you know, what is this? Of course. What did you do? and then so he was encouraging data analytics to use uh other supported tools uh right or wrong
+Remote: I yeah, I disagree with some of his reasoning, but um, so there's there's other uh agentic uh tools out there that we're looking at now like um, uh co-work in and snowflake, space obviously, uh, chorus and LLM suite.
+Remote: and some kind of like combination um of them. Although it is, you know, any anytime you sort of like cut off a capability, you just create a human whose job is to like copy paste things in in in between different um harnesses. Uh and so that's kind of where we are right
+Remote: I was trying to sort of like rebuild some of the pieces uh from agentic analyst, uh which is I should say it's it's focused on personal uh productivity and my sense of Agent Studio is that it's meant as more of a platform or sort of like uh
+Remote: like agentic applications than like personal workflow stuff.
+Remote: Maybe it can be both. It can be both. But uh, yeah, so that's that's my background and that's my is this agentic analyst? Is that in production right now?
+Remote: No, it was never really in production. Um, it was what we did is we got it in as a uh, as a plug-in in a skills registry, the CCP skills repo that was set up by Vadim and his team if you guys
+Remote: him under a new under. Okay. Um and then we distributed it that way. um so it wasn't in prod per se. I mean, uh it was in a place where anybody could grab it and use it, but it's not something that
+Remote: running like server side. It's all local. It's all like VDI, you know, your personal GitHub co-pilot agent running in your VDI.
+Remote: Oh, yeah, and you guys are all using co-pilot, right? Mostly? Yes, ton of co-pilot usage, yeah. Are you in dev, you're not fully in dev space or a little bit? We have dev space. Everybody in DNA has dev space. It's the software engineering container. It's not connected to our data.
+Remote: So it's like for a lot of um profiles, it's not super useful. Um, it's the sort of like again, it's this like it's this copy paste pattern where it's like let me go into snowside into the the snowflake UI
+Remote: on a on a web browser and like actually query my data and get a bunch of results and then I'm going to like copy that and and put it into this space and then ask that agent to do something with it and then I'm going to take its output and copy it back into another place and it's like, okay, you know, I'll use my LLM suite chorus to make
+Remote: a PowerPoint because Dev space came up with this insight after I pasted in data from it's like kind of like what are we doing here? That that's that we're sort of um
+Remote: uh, what do you call it? Uh
+Remote: There's a traversing that craziness. I know yeah. Yeah, yeah. Okay, cool. Have you looked at Agent Studio at all? Just very, very briefly, very, very high level. So yeah, totally. And are you guys are you guys doing anything like using
+Remote: Smart SDK or any of those kind of things? So yeah, so we used the Smart SDK package. So we we I started looking at um, the connections that we were using as MCP servers. So what we we used Smart SDK to make
+Remote: MCP servers running locally in VS code to connect to the uh software that so like Outlook for example. like we made like a SD we made it MCP using the SDK to uh sort of like connect to your personal outlook so that we were exposing
+Remote: tools to the agent and not just asking it to write arbitrary or run arbitrary Python or to get done when it's getting done. With the hope that that would it it just felt a little bit more secure. Okay, and um, I'm just asking questions as they come to me. The
+Remote: um and you know we have a uh we have directory.
+Remote: um, around MCPs and skills and plugins and things like that. I'm just asking because they're in the directory, there are some MCP servers already there and things like that. So I'm just wondering why why you chose to go to a different route versus like some of the
+Remote: ones we've already established and things like that. Yes. So when I'm none of that existed when I made a generalist. We we made them first and then we were told to sort of like hot swap things as they came in. I will say for the directory for like what's out there
+Remote: skills and MCPs. It's not all clear to me like what is
+Remote: like what is officially usable. There seems to be some sort of like firm wide check mark and then like a separate CCV check mark and so it's not always clear to me what we can use where and and and how.
+Remote: a couple of different maybe maybe I'm just reading it wrong, but I've seen what feels like conflicting opinions on that. Okay, you're you're saying more from theB perspective.
+Remote: Um, which one's like, yeah, yeah, yeah, because like totally, we have some MCB connectors for Outlook in there, right? Like and things like that. Um, yeah, it's just like at the firm wide level, it's okay, but is it okay in your smaller group as well? Is kind of what you're saying? Okay.
+Remote: Yeah yeah. Cool. Um okay, so you haven't gone to production. How so you said you had about a thousand people using this uh the agentic analyst, right? Yes, yes. Um, what about things like monitoring and observing and stuff like that? Like
+Remote: How do you know it was it's doing what it's doing? Like how are you it's just one agent? Is that what it is?
+Remote: Yeah, so it's so everybody who has GitHub co-pilot has an has an agent, right? Yes. Um, what we made was merely a a plug in, you know, set of instructions. Okay. Uh, uh, skills, tools, um,
+Remote: you know, MCPs and uh, and the like for that agent to take advantage of. So we never we I I always shy away from saying like we made an agent. What we we just gave the thing that everybody already has access to the
+Remote: ability to uh be super productive for them. I always wanted something to run in production so that we could build all kinds of stuff on top of it. Uh, I wanted to intercept the model calls, right? I wanted to build in
+Remote: um a bunch of like uh stop signs for like dangerous patterns and even for upskilling, right? If somebody's like going down a path that like just isn't useful for an analysis like, hey, there's a skill for like reading campaign data. It looks like you're reading
+Remote: right? So we wanted that we wanted all that stuff. We were going down those roads but uh, yeah, we just I I don't we just didn't get to the point where uh we had connected with an like like from my personal standpoint it was it was sort of a race to connect with all the right people to
+Remote: figure out how to build that before sort of um being asked to go and and and use other tools instead of sort of like building them for ourselves. Got it. Okay. Um, and now since you're redoing it, are you kind of looking at
+Remote: and
+Remote: some of our tooling and things like that in your process like or what can we do to help you like yeah, I can walk you through things like that all that stuff, right? I just want to get us all on the right page. Yeah, yeah. There's there's a lot there's a lot happening.
+Remote: Uh and it feels like
+Remote: So as as far as personal productivity is concerned, there's like a couple of big avenues that we're looking at. One is we're working with our snowflake product team.
+Remote: Uh I'm I'm now in DNA product as a result of this uh agent that I made. Um Okay. There again, I just said I I I didn't make an agent but um so
+Remote: We're working with the snowflake product team to try to see if we can essentially recreate a lot of what we were doing in the snowflake uh snowflake co-work.
+Remote: what it's called? I don't know if you're familiar with that. Is that like the Genie thing they have? It's yeah, it's the snowflake version of Genie. Yeah. Okay, good. Okay. Yeah, yeah, yeah. Um only it's a little bit better. It can sort of like write and run arbitrary code. It has like a Linux like sandbox situation in there.
+Remote: Um
+Remote: So and and that is super useful. But we're running into roadblocks with like
+Remote: I mean, I I hear something new every week, but one of this these ideas is uh, authentification like Oo authentification from a vendor product to another vendor product seems to be a sticking point. So like if we wanted my snowflake agent to
+Remote: connect to our version of data hub to get metadata on a table like that's somehow a problem. So it's like, okay, now we're back right where we started where we have this fragmented series of agentic interactions. Um, and so that's
+Remote: that's kind of like where I think like, if I think about where Agent Studio fits into it, it's to build a sort of centralized orchestrator that can make the connections to the tools I actually use so that I can get more sort of like 10 to 10 work dots. Okay, yeah, all right. Absolutely.
+Remote: And then also we we offer a lot of this stuff the back end infrastructure like agent hosting and things like that for you so that you don't have to go figure that out yourself. Um like in Q1 we're doing control tower, which is like so you can observe how your agents are going. So if you have a
+Remote: fleet of them, you'll be able to see what's going on where and when they're scheduled and things like that. Um so we have a lot of that kind of stuff on top of like firm wide memory and knowledge bases and those things, right? How much can we like customize the harness? Can I like write the actual code to
+Remote: find the harness myself or is it
+Remote: What is agent? Is it drag and droppy or is it code? So so agent Studio is a little uh it's a mixture of things, right? Um, there is a UI, so you can go to agentbuilder.com and go play with it right now today, okay? Uh,
+Remote: and that UI is going to change a tiny bit on Friday. There's going to be more of a intent-based flow, so like you're literally going to just chat what you want to do. I'm building a weekly highlights builder going from Jira and confluence and it's going to summarize it all up for you and then it'll wreck
+Remote: recommend what MCPs and tools and skills you should add to connect. So it's an easy way to build, right? So there's one UI variation of that. There's also you can use the SDK and there's a CLI to build as well. Oh, okay.
+Remote: So the CLI is getting uh just got released in beta and we're improving it into next year. So you'll be able to use both of those, but the idea is is by using Agent Studio, you're like already on the governance track, like everything that you pull in
+Remote: it's it's not a problem. It's not like you know what I mean? Like a lot of times developers they go down the boat and then they find out, oh wait, I did something totally off and governance is like, no, no, no, you can't do that. But like just to even get it in and use the agency it comes with the defaults that it's like
+Microphone: Is that you?
+Remote: you don't have to worry about a lot of those things, right? Um Do you have a snowflake MCP server? I think we do honestly and I can double check for you. um but because it's one of the top ass from CCB for sure. So wait a second.
+Remote: Yeah.
+Remote: So I can make an agent in production that connects to my personal email and and my personal snowflake access.
+Remote: Uh, if uh, let me double check on the snowflake server, but yeah, you should be able to do that. I mean, I'm in here now at the MCP directory, there's this
+Remote: snowflake.
+Remote: Yeah. there's like 20. Yeah, but click on the verified button. That's probably what you want to use. I know it's really weird. It should be checked on at all times. Okay, wait. Um, but the other ones are like people at the firm just made the MCP.
+Remote: Okay, yeah, hold on. verified is like we've gone through and said this is the official one you should be using. Where's the verify button? Uh, two two MCP servers. Uh, I'm actually looking. Uh where is the button?
+Remote: Uh, click on tools maybe.
+Microphone: I don't.
+Remote: Oh, okay. Um, maybe environment just do environment production. Yeah, right. And let's see. I don't know where the button is actually right this moment. I was literally looking at it this morning, so
+Remote: Um, you have a couple in here.
+Remote: Okay.
+Microphone: . And
+Remote: But um, I can also like uh get we can get on a call and go through them if you want.
+Remote: Wait a second. Okay. And you you have an outlook
+Remote: Oh, there's no outlook. Hold on. No, there's outlook. We have it on the road map. so like let me give you a second. Development. Yeah, we do have an outlook. There is an outlook thing. Um but uh let me get back to you. I can get it for you. But we do have a it's
+Remote: on the road map. Um we're we're borrowing from the OM suite people for that one. But you'll be able to use it. Because the OM suite is built on smart SDK on our stuff anyway. so like Yeah. And now they got moved into our team. Oh really? Yeah, yeah, yeah.
+Remote: So, Jeremy, I feel like I know you. Are you on the 16th floor in Five Manhattan? Yes. You are. Okay, cool.
+Remote: Do you have brown shoes? Do you have brown leather shoes? Yeah, I do. Yeah, you do. Okay. Wow. Okay, wait a second. I used to like and you had a little fan, a plug in USB fan. That desk I was sitting at for a long time.
+Remote: What does? Wait a second. So you look out.
+Remote: By the beehives? Yeah, by the beehives. Yeah, yeah.
+Remote: No kidding. We're neighbors. I know. Yeah, yeah, but anyway, so side note. Um, okay. Um, we gotta talk more. We gotta. This is great. I have a ton of questions. Absolutely. when I come when I come back over, we'll totally talk more. Okay. Um
+Remote: besides that like, okay, so uh where are you stuck with anything? Like what's your biggest like thing today that you're like, man, it's a huge hurdle, maybe there should be something out there that could like really, you know, if it was here, we we would be
+Remote: move
+Microphone: Okay.
+Microphone: I do. So you mentioned that you haven't gone deep into Agent Studio, the SDK
+Microphone: Is there any reason that it's preventing you to take a look at that because there's a lot in there and one one of the issues that I I'm identifying is that people know about the new studio, people know about the SDK, they know about RT
+Microphone: But they're like, no, I just don't go in. I haven't, I haven't tried it. and the team is consistently adding stuff. So, my
+Microphone: thing is like how do we can make teams like yours or your role get more interested and and get easy access to like the things that we launch and develop.
+Microphone: Yeah.
+Microphone: Yeah.
+Microphone: If remember that the agent uh the entire genetic development has the no code version but also the
+Microphone: deep technical version. So like ultimately like if if for example, if we develop some sort of like MCP that connects to LLM suite, would you be more do you think in your work for like, hey, I want to do this. And
+Microphone: documentation get straight to you like, hey, yes, you can do it with the agent SDK or the smart SDK and see how you can do that, it will be that an option. I know I'm leading but like I'm trying to understand how we can make discoverability easier for you.
+Microphone: Yeah.
+Microphone: Yeah.
+Microphone: Yeah.
+Microphone: Man, it's going to be a massive headache. Yeah. Yeah.
+Microphone: Yeah, yeah.
+Microphone: . Okay.
+Microphone: I remember.
+Microphone: Love your enemy. Thank you. Bye.
+Microphone: We good?
+Microphone: Yeah, that that was a good one. Yeah. And we got some really cool stuff.
+Microphone: Cool, cool. Let me work let me work the transcripts and I'll send you my my updates.
+Microphone: Keep doing it. Yeah. Bye man. See you.
