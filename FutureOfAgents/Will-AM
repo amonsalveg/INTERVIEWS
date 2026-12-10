@@ -1,0 +1,167 @@
+Transcript 11:32
+Remote: Claude earlier and matched it with the synthesis he had.
+Microphone: Yeah, we can review that together if you want. I have a few ideas.
+Remote: I just want, yeah, I just wanted to make like an HTML kind of page I could show you this is what came out of it kind of thing.
+Remote: Cool.
+Microphone: Yeah, yeah. But I have a few ideas with the things that um Bitten created.
+Microphone: Like how do we can start like checking the the gaps and the things that wanted us to like cover so you can show that to and Jason.
+Remote: Okay.
+Microphone: Uh, what's the name of this guy? Forgot.
+Microphone: Okay.
+Remote: Well, William.
+Remote: We got him now.
+Remote: he's coming now.
+Microphone: Nice.
+Remote: What's up? What's up, man? How are you doing? How's it again? I'm good. Um, so first off, do you know any, do you have any idea why you're here? Because some people don't understand. Okay, cool. Um, and okay, so I'm Darren.
+Remote: Uh, I'm part of I'm a new product owner for Agent Studio. Okay. Um, and kind of like the agent builder platform. And what we're doing right now is we're kind of going through our next year planning and road maps and strategy
+Remote: and we're trying to figure out um Agent studio or agent builder like anything in there. Um
+Remote: what are people needing from this tool? Um, and what are we like what should we have on our road maps for things for next year, right? We're literally try to reinvent from the bottom up and we've been out talking to everybody. Um, I think I've done like 20 interviews over the last three months
+Remote: like and our boss keeps throwing it in there, keep going, let's do it. So we're trying to sit here and figure out from your perspective, right? First off, like, what are you doing to automate some of your workflows today, right? Just like and what are some of them? What are some of the use cases?
+Remote: . Uh um, and then I wanted to maybe if we have a couple minutes, I'll show you some of the new stuff in Agent Studio and things like that and then we can kind of like talk about um, are there any gaps or anything that would help you guys move forward and like, you know,
+Remote: Awesome. So sorry, that was a lot. No, it makes sense. Um so let me give you quick context on who I am, what we run. Um we'll go from there. Cool. So I look after the data science function within asset management. Um so it's about 40 data scientists.
+Remote: those are split across um both the business lines. So we have people in the investment space, the client space, operations and client service. But also the split between people who are working on kind of top down strategic priorities versus people who are working on platform capabilities versus people who are
+Remote: working in a full deployed manner, kind of working directly with, for example, our investment teams kind of building things out on the floor with them.
+Remote: Um, so there's a bunch of stuff in production across the board. I think total users is about
+Remote: across everything, maybe about 1500 to 1800 depending on how you count things. Um across kind of sweeter platforms. The biggest of those is probably in the investment space. Um, the agents there are on about 1,200 total, maybe about 800 active. But then the tool layer
+Remote: below that is significantly higher in terms of usage because you've got people who are connecting to the underlying components through things like co-pilot, through all the other kind of bits and bobs.
+Remote: Um, sometimes the frameworks we are
+Remote: And we were pretty early to move some of the core stuff into Atech, um, but we've obviously got a tail of stuff that isn't. Um, so there's a bunch of things that are either kind of classical diagraphs or are just so simple that they're not really bothered. Um, you know, kind of one shot prompt type stuff, which is
+Remote: kind of workflow somewhere. So that'll all get moved onto smart decay because of the wrist stuff. Um whereas the core work now anything we're building now is kind of core smart decay and it's kind of core agentic in terms of the patterns it's using.
+Remote: I guess the other points is pretty worth making. Um, in terms of the kind of strategy from our side, we've tried not to
+Remote: tightly bind the capabilities we're building to places either we try either not to compete with the labs or with you guys where we can help it, but also slightly bind ourselves to interfaces.
+Remote: So that means is don't go and build models, obviously. It's
+Remote: new age. Uh don't try and build harnesses. Don't try and build uh or don't tightly bind ourselves to a single UI. Instead try and focus on the bits that we think are long-term persistent. So curating memory properly once. Um
+Remote: everything we build. Having a single skills repository and a really good governance layer around how we share and interact with those. Um, chat history, dreaming, these types of things. Trying to create the kind of data asset that's long term and then building everything else to point against that.
+Remote: What that means is that when we talk to people like you guys, the
+Remote: the way we interact with some of the pieces is a little bit different. So I build on smart decay to build agents.
+Remote: I'm behind the scenes having to overload bits of the way those classes are working. So for example, we directly use the tool class, but the interactions to the mesh are overloaded to hit our tool mesh, which is our governed asset management level tool mesh. You know, if I'm hitting skills,
+Remote: I'm reusing the skill types, they're interoperable. I'm still building on the existing, you know, harness agent or fire decay agent. But some of the primitives themselves are overloaded just so that they're directly interacting into the line of business capabilities.
+Remote: Does that make sense?
+Remote: explain that a little bit like dig in a little bit on that one. I'm just yeah. I just want to make sure. Yeah, okay, so like let's say tools is probably a really good example. Okay. Um, we have MCP servers across
+Remote: which are built using the standard library which all money use. Okay. But then we have an AM level mesh of those MCP servers.
+Remote: Okay. The reason we have the AM level mesh of those is that it's what allows us to control the governance in terms of routing.
+Remote: If you think about like an agent for a second, especially once you start putting search out there, the descriptions which people write are typically not governed.
+Remote: Right. So when you have things like the firm wide mesh, if you go and search on that and you put price, you get 50,000 fucking things popping out. It's terrible. It's basically impossible to actually implement a data strategy. Right? And so for us, what I can have is I can have a single mesh at the M level. I can have a single search.
+Remote: So I have a search capability as a tool or I'm building one now and that will wrap across skills, tools, memory, agents, data, code, whatever it might be. That means is I can kind of inject principles for how I want to use things um into these templates, you know,
+Remote: before you build something look to see if it exists already. prefer tools to data in memory or skills. So you get the live version
+Microphone: So it's it's it's like a hardness within the hardness.
+Microphone: for your for your unit.
+Microphone: Yeah.
+Remote: It's not even It's not even necessarily the harness itself. The harness we're directly using yours. It's just we're overloading where the primitives come from, right? So if you take say the tool class, I'm inheriting from the tool class it's just that like the the
+Remote: how you show around how auth is handled and where it connects to, you know, list tool is connected to the AM level mesh instead. If I want to list skills, I'm connected to our skills libraries. So I can still use your pieces. I'm still directly interable. I've just got a very very light layer
+Remote: that sits over the top of it, and then everything else, I'm using natives MDK.
+Microphone: Got it.
+Remote: Um, and I got the feeling is that's probably where a lot of people can end up long term. You know, it's one of the things I was talking to about the other day was I I want to fully integrate with with everything we're doing. But to do that properly, I kind of need to be able to just overload some of the
+Remote: locations where things point at 4:00 a.m. right? Like brilliant. I've got all these tools. I've got them on a govern mesh. They're all available. All of the authors handled AM. I just want to have an AM mode where I can just punch our tool mesh and our skills mesh instead and we'll we'll pull it through.
+Microphone: Yep. Yep.
+Remote: Do you see what I mean? Yeah, I totally see what you're trying. My gut feeling is a lot of people are going to end up looking something like that, just because I think things like trying to govern search, like a proper working hybrid search with ontologies and top of descriptions.
+Microphone: Yeah.
+Remote: overall of these primitives at a bank level isn't going to work. But it's just it's just never it's not really feasible and it doesn't need to be.
+Remote: Exactly. and then it's yeah.
+Microphone: And centralizing one team it just doesn't make any sense. If each team can create their own and basically routes to whatever you need the way you you're doing it, it's what it's what works. Yeah.
+Remote: Exactly, because we're we're just reusing all the code that was built, we're just instantiating our own mesh at the top of it, and even that I think is using the same code. So it's it's um, I I think little configuration changes in terms of the way people think about some of these have a big difference long term.
+Remote: as I said, at the moment for us it's a bunch of overloads, but long term my hope is I just change a config file somewhere. So.
+Microphone: Yeah. And and actually we just had a conversation with Manoj and he was saying that this exact way of working that he's envisioning for our orc and the other orcs we partnered like yours. Like we build infrastructure the core, but then you build on top of this. So we
+Remote: Yeah.
+Microphone: can actually adjust your use case. So I I think this is a great example of that.
+Remote: So I think the other point I'd make as we go into the agent stuff is
+Remote: We
+Remote: The way I think about governance is a layer more abstract than I think the way you guys think about construction of agents.
+Remote: So
+Remote: We tend to think about governance at a template level.
+Remote: So, I have
+Remote: If I look across all of the things I've built over the last couple of years,
+Remote: There's only about four abstract problems I've really solved.
+Remote: right? It's synchronous chat with users, it's asynchronous briefing type tasks, it's content extraction and it's workflow learning and workflow following, right? Like that's it's variations on that theme is basically everything I spent the last two and a half years on. And I'm assuming
+Remote: what most people have.
+Remote: Um, so when we think about it from a risk perspective, what we've tend to what we're working towards now is trying to work towards having a set of templates which are heavily tested to those use cases. Right, so I take workflow following.
+Remote: I have a harness configuration. We use that, we use the harness edge and I have a set of config for the way we want that to run. I have a set of extra instructions which I'm adding onto that. I have things like white list and black list of tools and all that kind of stuff you might expect. And then I've tested
+Remote: with a shit ton of synthetic examples of workflows and real examples of workflows to prove out that it's viable.
+Remote: What that means is that when I have a workflow following task, I'm building that template. I'm not selling from scratch each time. Okay. But from a risk perspective, I can use 1AT because I've tested the general case already and I can essentially point
+Remote: at the AT for our workflow following work and I'm just instantiating another one of those with a different set of tools or a different skill going into it or whatever it might be. It's business risk, right? And so the business risk is the skill and that's outside of my governance theory I mean.
+Remote: And it's the same things at chatbots. It's the same for asynchronous tasks, it's the same for content extraction. So like we've been trying to think about things in terms of
+Remote: building templates which we can cover the risk on and then trying to build either bootstrapping or learning routines to actually get those tuned for problems in neat ways. That's where a lot of our time goes, right? So how how do I then take that template?
+Remote: and have a learning pattern that can quickly get the thing working to do whatever job I'm putting it into.
+Remote: Um
+Remote: And so, yeah, like by and large it's
+Remote: I think the templating has helped us because it's narrowed the problem and it's again, you see it in the way smart SDK is being built, you know, there are there are sub agent types, right? You've got the harness agent, but there's a bunch of other things people have built there. We're not really doing anything particularly different to that. We're just having a a set of
+Remote: more abstract variant that sits over the top of it. I'm not trying to mess around with the harness because I don't really want to touch that because I don't think I'm going to add value there. Right like I I don't want to be competing with Google plus you guys. I'd rather just work on top of that. harness works pretty good for just very
+Remote: we're doing, so we're happy with that. Let's let's wrap that in a way that we can from the risk perspective and then work against it.
+Remote: Makes sense. I'm meandering into deep technical detail. I'm assuming this is. No, this is really good, really good. And then quite next question to you though, you said you had like 600 or something agents running? Users. Right? Users. Uh, how many agents do you have running?
+Remote: Is it like a handful? Is it like 20? Is it I don't know. Just a guestimate. Across asset management we're probably at like
+Remote: 20-ish but then you go Okay. So like you know, I talked about the template, there's a pile of variants of that Q&A template which are the same base template but that you know, this is the person's one and it's got their chat to it. It's got different tools or different skills added or different
+Remote: permutations from a from a white list of stuff. So assuming you don't count the customizations, which I don't. Yeah. at most 20 across AM like in my scope, maybe at most 10.
+Microphone: And those are in production. How many do you have in sandbox or in testing?
+Microphone: Please.
+Microphone: Okay. Good. Good.
+Remote: Not many. Um, we tend to be pretty quick and proud. We're not really running there, yeah. Okay. Um, and the reason I ask was more around observability and monitoring. Yeah. Like do you have what you need right now? Like what are you looking for? Like
+Remote: because this is going to span out where people might have fleets of these things running like, okay, here is here is my pet one on this. Um, yes and no. So we get what we get out of the box, which is good. and we get some of the testing, which is okay.
+Remote: Um, what I want
+Remote: And I think a lot of us are going to be focused on over the next year is dreaming type process.
+Remote: And so I want a really, really, really clean annotated chat history.
+Remote: Okay. Um
+Remote: And by that, I mean, I want not just things like it in a way I can query it very quickly and elegantly and I don't have all the goddamn noise if I don't want it. Um, and I don't just mean things like being able to semantic search it and that stuff. I mean things like
+Remote: I want to be extracting problems from continuation. right like I asked I said go build this. it goes build it and I said this is shit. I don't want you to do that. Why do you do that? right? like I I want to be trying
+Remote: to curate some features over the top of some of these things around
+Remote: whether it went well, whether it went wrong, if this was a good case, a bad case. So I think at least from our side the view would been we can probably write very, very small models for this. Um something very, very light which isn't going to cost a fucking fortune if we're going to be embedding any
+Remote: we can probably do something against that. but just trying to create something so we can see. I think becomes really valuable. because I think like there's metrics people don't look at very often which become really viable once you do. Like how often do I one shot a problem?
+Remote: is a really nice thing to be tuning an agent against. I think almost nobody does right now. You know, you can kind of infer it by looking at the length of the chat history, but it really doesn't work.
+Microphone: Yes.
+Remote: whereas how often did the user have to tell me, no, that's not right, try it this way or can you be a bit better or, you know, change the tone? Like be able to actually quantify some of those things, I think is really valuable.
+Remote: So I I think given how much people are going to be mining these chat histories for stuff, I think
+Remote: if we can find ways to curate very, very light and I mean very light for cost perspective, ways of trying to just tag what some of those things are, I think you're in some very positive places.
+Remote: Okay, and what about in terms of like
+Remote: Like, do you you want to see like an overall view of everything running at once? Like what do you want to see?
+Remote: Like, you know what I mean?
+Remote: I do. Um and I think there's a difference between what's cool and what's useful. Like don't like it would be absolutely fucking cool to be able to see it all in real time and visualize it and put it on a board somewhere and most of like senior MDs would lap it up, right?
+Remote: but it's not necessarily valuable for most things, like just what I mean? Yeah.
+Remote: Okay. Cool. And then um, what about uh
+Remote: So you're mostly using Smart SDK, it seems like. Yeah. Have you played around with Agent Studio at all?
+Remote: Um, not much. I saw a very early demo of it. Um, conceptually it looked good, but it also looked conceptually scary as shit, which is why we kind of staye away from it. Explain, explain that that quote. What do you mean by scary shit?
+Remote: If I
+Remote: I have to review the risk documentation, or my team looks at the risk documentation for every goddamn agent that gets put together asset management.
+Remote: And
+Remote: the percentage of those that come out clean the first time from a testing perspective is basically nil. Okay. right? And that's coming from engineers. And I think what we're doing with Agent Studio is awesome and it's
+Remote: and we're giving access to everybody. But it's also scary because you're putting things we're idiot
+
+Transcript 11:51
+Remote: full 180 uh release of it. So maybe take a peek and just see what's there. Um but now for the build phase, it's more on this describe your intent and your goal, what are you doing? Um and then it kind of um drills
+Remote: in with a few more followup questions to get it closer and it summarizes all that and then starts giving you like these are the MCPs you these are the tools you want, these are the skills you might want to use, right? So it's going more on this like just chat and it'll figure it out. So we're going away from
+Remote: from the canvas kind of drag and drop thing. Um but I know for you it sounds like agent builder or agent studio might not even be something you would use. You're more of like a a developer kind of team right. I am but I also exposing this stuff to
+Remote: people who like I'm exposing this type of workflow to my clients and I was like shit. So if what you have is code as well as a UI and I can just take that library and tweak a couple of bits of it, then I'll take the damn thing, use it and put it in front of all my users because
+Remote: I'm building a security agent the same as yours and all I'm doing is like messing with a couple of components. that makes my life a lot easier and it probably means that I'll be compliant when you guys say, oh and now there's an agent registry for whatever and I need to be able to search against that and all the other nice things that come with
+Remote: . Right. So
+Remote: Yeah, like if
+Remote: Are you thinking about this? are you thinking about this as a back end product or are you just thinking about this as a front end product? No, it's both. Um, we just we're working on a CLI right now. Um, you'll be able to call that there's a front end. So the front end stuff that
+Remote: happening at the moment, you can export the code out of it. So you can start like kind of like your template, right? It's kind of like creating it for you and then you can export it out and do all like your own configurations and things like that. Um and then bring it back in and then
+Remote: you'd be like, no, this doesn't work, right? You stay within the boundaries of like kind of governance, right? Yeah. Um, which is the the best part about this. Um, but we are working on uh the back end part of this. uh like the CLI. There's also
+Remote: um, we just released managed agents.
+Remote: Yeah. Which which I don't know if you've seen that, but it gives you a 30-day to 90-day URL until your use case is in production and then you can actually get that URL the API permanently, right? So I think that helps for a lot of people. Do you
+Remote: How many dev teams do you have? Or how many dev people are you working with?
+Remote: I mean, across asset management. It's huge, right? Yeah, yeah, yeah. Okay. So you guys have, like a lot of teams don't have the bandwidth to do their own infrastructure and stuff like that, right? So that's why this works for a lot of people. It does make sense. I think for me the issue with
+Remote: something like that is simply I want access to logs. Like I from a selfish perspective which is the I don't want to lose the exhaust from these things.
+Remote: Okay. And what about um experience with use cases?
+Remote: Anything there? Have you been are your use do you have one do you have multiple use cases in Luma, like that kind of stuff?
+Remote: Uh, in
+Remote: In terms of sorry, do you mean Luma cases or do you mean kind of use cases? No, no, no, no, Luma cases because it kind of they kind of all go together, right? You can't necessarily go to production if Luma's in development and it kind of like messes it up. I
+Remote: my entire investment piece against one case, but then I have operations and I have multiple in the in the client space. Um so a lot of it's been more structured. As I said we we build the we build our own technical risk documentation
+Remote: in a more concise manner. The cases we end up having are much more around how we've had to go to the core communities uh within the various different business lines and they are around the kind of technical side of it. so that makes sense.
+Remote: Okay. Because we reuse on the technical side. So like if we take your agent builder experience for a second, right? Yeah. and I can chat with it, it can help me find the right tools, it can help me find the right skills to build.
+Remote: If I wanted to
+Remote: just change those searches to hit my end points.
+Remote: right? Like
+Remote: How
+Remote: Is that the kind of thing you'd be interested in trying?
+Remote: Right? Like I I'm assuming that I'm with, you know, we're using the same MCP servers as you guys, which means we support the exact same goddamn interface.
+Remote: So
+Remote: I mean, I I I assume I could just pull the code and change the config and it would work, right? Like I haven't tried it so I can't verify right this moment. You know what I mean, right? Like I guess my question is more um
+Remote: More generally, where where do you come down on that view? Are you of the let's have one portal and try and make it work? Are you of the view that we can all take what you guys are doing and just have variants of it, you see what I mean?
+Remote: Um, so that's an interesting question right now and that's kind of what we're here chatting about. Um, we're kind of putting our viewpoints together on what what we want to do. Um, from a CDA or AMDP perspective, I think
+
+Transcript 11:58
+Remote: coming up with some insights based on everybody we talked to. Maybe we'll come back and we can read back to you what's what was like we could go over it again. We could also uh a few groups I've mashed road maps with. so we're trying to like do comparisons where people are and understand
+Remote: literally what's missing. Um I've got one more for you. Yeah, okay. Love agenting.
+Remote: that again, one more time. The agenting.
+Remote: So, if you look in the way things like the harness agent work, they have the capability to create sub agents.
+Remote: I think we've been treating that fundamentally differently to how we treat the normal age and construction process.
+Remote: So
